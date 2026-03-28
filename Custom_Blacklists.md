@@ -1,4 +1,4 @@
-ALiVE already has a blacklist of units, groups and buildings that have no business being in a military environment. Mission editors can choose to blacklist additional items using the variables below. The variables can be entered in any module init field, such as [ALiVE (Required)](ALiVE__Required) "ALiVE (Required)").
+ALiVE already has a blacklist of units, groups and buildings that have no business being in a military environment. Mission editors can choose to blacklist additional items using the variables below. The variables can be entered in any module init field, such as [ALiVE (Required)](offline_stub) "ALiVE (Required)").
 
 Note that to completely remove things like AA from your mission, you will need to blacklist all AA units, vehicles and any Groups that have those classes as well.
 
@@ -123,6 +123,6 @@ NOTE: Currently you cannot blacklist Strategic tasks
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Custom_Blacklists&oldid=2579](Custom_Blacklists)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Tutorials](Category_Tutorials "Category:Tutorials")
+* [Tutorials](offline_stub "Category:Tutorials")

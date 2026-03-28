@@ -1,6 +1,6 @@
 |  |  |
 | --- | --- |
-| [Icon sys data.png](File_Icon_sys_data.png) | **[ALiVE Data](ALiVE_Data "ALiVE Data")** |
+| [Icon sys data.png](offline_stub) | **[ALiVE Data](ALiVE_Data "ALiVE Data")** |
 
 ## Contents
 
@@ -22,15 +22,15 @@ ALIVE Persistence stores mission and player data either locally or in the cloud,
 
 Persistence is configurable on different modules, allowing mission makers and server admins to choose the level of mission data to be stored and recalled. To turn on persistence, choose the option in the relevant module. Persistence is OFF by default.
 
-[![Profiles](assets_50px-Icon_sys_profile.png)](File:Icon_sys_profile.png "Profiles") Virtual AI System persistence stores the state of all virtual AI profiles including current location and combat effectiveness.
+[![Profiles](offline_stub)](File:Icon_sys_profile.png "Profiles") Virtual AI System persistence stores the state of all virtual AI profiles including current location and combat effectiveness.
 
-[![OPCOM](assets_50px-Icon_mil_opcom.png)](File:Icon_mil_opcom.png "OPCOM") Military AI Commander persistence stores the current orders relating to each Objective. If AI Commander persistence is off when a server starts, the AI Comd will review the current state of assigned objectives based on the location of available units and issue fresh orders as normal.
+[![OPCOM](offline_stub)](File:Icon_mil_opcom.png "OPCOM") Military AI Commander persistence stores the current orders relating to each Objective. If AI Commander persistence is off when a server starts, the AI Comd will review the current state of assigned objectives based on the location of available units and issue fresh orders as normal.
 
-[![CQB](assets_50px-Icon_cqb.png)](File:Icon_cqb.png "CQB") With Military CQB Persistence on, ambient CQB sectors are stored to DB (not individual CQB units). Players should take care clear a sector fully before a server restart. If not, the sector may still be considered occupied and fresh CQB units will spawn in that sector.
+[![CQB](offline_stub)](File:Icon_cqb.png "CQB") With Military CQB Persistence on, ambient CQB sectors are stored to DB (not individual CQB units). Players should take care clear a sector fully before a server restart. If not, the sector may still be considered occupied and fresh CQB units will spawn in that sector.
 
-[![Player](assets_50px-Icon_sys_rwg.png)](File:Icon_sys_rwg.png "Player") Player Persistence comes with the [ALiVE Player](ALiVE_Player "ALiVE Player") module and stores a large amount of player data to the database, including location, medical state and equipment. The module has a option to turn Database saving OFF. In this case Player data will be saved for the current mission only - once the game is restarted, the player states will be reset. This is useful for people who want player persistence for JIP or disconnected players but not between missions.
+[![Player](offline_stub)](File:Icon_sys_rwg.png "Player") Player Persistence comes with the [ALiVE Player](ALiVE_Player "ALiVE Player") module and stores a large amount of player data to the database, including location, medical state and equipment. The module has a option to turn Database saving OFF. In this case Player data will be saved for the current mission only - once the game is restarted, the player states will be reset. This is useful for people who want player persistence for JIP or disconnected players but not between missions.
 
-[![Logistics](assets_50px-Icon_mil_ML.png)](File:Icon_mil_ML.png "Logistics") Player Logistics persistence is enabled by default and will store the location and contents of vehicles, objects and players. Vehicles and objects are saved when they are moved or accessed by a player using ALiVE [Logistics Support](Logistics_Support "Logistics Support").
+[![Logistics](offline_stub)](File:Icon_mil_ML.png "Logistics") Player Logistics persistence is enabled by default and will store the location and contents of vehicles, objects and players. Vehicles and objects are saved when they are moved or accessed by a player using ALiVE [Logistics Support](Logistics_Support "Logistics Support").
 
 ## Exiting and Shutting Down
 
@@ -130,6 +130,6 @@ Persistence is predicated on the mission.pbo name. You can can change the displa
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Persistence&oldid=2542](Persistence)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [War Room](Category_War_Room "Category:War Room")
+* [War Room](offline_stub "Category:War Room")

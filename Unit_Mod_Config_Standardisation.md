@@ -38,7 +38,7 @@ Now lets look at the group definitions for BLU_F faction in CfgGroups
     - Support
     - Air`
 
-:   [![Onebit note.png](assets_Onebit_note.png)](File:Onebit_note.png) **Note:**  Do not make custom CfgGroups categories. Only use Armored, Infantry, Mechanized, Motorized, SpecOps, Support (note the US spelling). Use Group Names for your customisation and so your unique mod shows up in the editor list. Changing category names will likely cause problems for ALiVE and other mods that rely on them.
+:   [![Onebit note.png](offline_stub)](File:Onebit_note.png) **Note:**  Do not make custom CfgGroups categories. Only use Armored, Infantry, Mechanized, Motorized, SpecOps, Support (note the US spelling). Use Group Names for your customisation and so your unique mod shows up in the editor list. Changing category names will likely cause problems for ALiVE and other mods that rely on them.
 
 ## Config Sample
 
@@ -638,6 +638,6 @@ class CfgGroups
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Unit_Mod_Config_Standardisation&oldid=1734](Unit_Mod_Config_Standardisation)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Tutorials](Category_Tutorials "Category:Tutorials")
+* [Tutorials](offline_stub "Category:Tutorials")

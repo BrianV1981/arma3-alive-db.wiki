@@ -23,7 +23,7 @@ Press F5 in Eden and look for the module titled **ALiVE Virtual AI System**. Pla
 
 ### Parameters
 
-1. ***Enable [Debug](ALiVE_Debug_Settings "ALiVE Debug Settings (page does not exist)")** (yes || default no)*: Enabling [debug](ALiVE_Debug_Settings "ALiVE Debug Settings (page does not exist)") on this module will show you all profiled groups on the map in game. Groups that are spawned in will be completely colored in, while groups that are currently profiled will retain some transparency.
+1. ***Enable [Debug](offline_stub "ALiVE Debug Settings (page does not exist)")** (yes || default no)*: Enabling [debug](offline_stub "ALiVE Debug Settings (page does not exist)") on this module will show you all profiled groups on the map in game. Groups that are spawned in will be completely colored in, while groups that are currently profiled will retain some transparency.
 2. ***Persistent** (yes || default no):* enables Virtual AI [Persistence](Persistence "Persistence") for multi session operations with [ALiVE Data](ALiVE_Data "ALiVE Data").
 3. ***Synchronisation Options** (dropdown):*
    1. *Only Virtualise Synced Units* (default): This option will instruct ALiVE to profile any unit synced to this module. To learn more about how to sync things in Eden, [go here](https://community.bistudio.com/wiki/Eden_Editor:_Connecting)
@@ -46,7 +46,7 @@ Press F5 in Eden and look for the module titled **ALiVE Virtual AI System**. Pla
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Virtual_AI_System&oldid=2417](Virtual_AI_System)’
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
-* [War Room](Category_War_Room "Category:War Room")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")
+* [War Room](offline_stub "Category:War Room")

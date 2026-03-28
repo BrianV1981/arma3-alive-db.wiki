@@ -8,9 +8,9 @@
 
 ## Getting Started
 
-[![](assets_180px-ALiVESchematic.jpg)](File:ALiVESchematic.jpg)
+[![](offline_stub)](File:ALiVESchematic.jpg)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:ALiVESchematic.jpg "Enlarge")
+[![](offline_stub)](File:ALiVESchematic.jpg "Enlarge")
 
 Module Schematic, many thanks to Mazza.
 
@@ -22,7 +22,7 @@ NOTE: If you want to add any friendly AI units or player vehicles you need to ma
 
 To begin with, place the Core modules. These should not be synced to anything.
 
-1. Place an [ALIVE (Required)](ALiVE__Required) "ALiVE (Required)") module
+1. Place an [ALIVE (Required)](offline_stub) "ALiVE (Required)") module
 2. Place an [Virtual AI System](Virtual_AI_System "Virtual AI System") module
 3. Place a [Player Options](ALiVE_Player "ALiVE Player") module
 
@@ -32,7 +32,7 @@ Next, we'll set up a base for BLUFOR. The AI need a base to start from so make s
 
 1. Place at least one playable unit on the map
 2. Place a circular area marker covering a military compound on the map and name it BLUFOR_1
-3. Place a [Military Placement (Military Objectives)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)") module in your BLUFOR base, choose the desired options (e.g. light infantry, company strength) and faction and add the marker zone name to the TAOR box (type in BLUFOR_1)
+3. Place a [Military Placement (Military Objectives)](offline_stub) "Military Placement (Military Objectives)") module in your BLUFOR base, choose the desired options (e.g. light infantry, company strength) and faction and add the marker zone name to the TAOR box (type in BLUFOR_1)
 4. Place a [Military AI Commander](Military_AI_Commander "Military AI Commander") module for BLUFOR and select Invasion mode in the options
 5. Sync(R-CLick > Connect > Sync to) the BLUFOR Mil Placement module to your BLUFOR AI Commander module
 
@@ -40,11 +40,11 @@ Next, we'll set up a base for BLUFOR. The AI need a base to start from so make s
 
 Now add some OPFOR occupying the rest of the map
 
-1. Place a second [Military Placement (Military Objectives)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)") module, select desired options (e.g. Light Inf, Battalion Strength) and an OPFOR faction. Type the name of the BLUFOR base marker into the Blacklist box (BLUFOR_1)
-2. Place a [Military Placement (Civilian Objectives)](Military_Placement__Civilian_Objectives) "Military Placement (Civilian Objectives)") module and select desired options. Once again, type the name of the BLUFOR base marker into the Blacklist box (BLUFOR_1)
+1. Place a second [Military Placement (Military Objectives)](offline_stub) "Military Placement (Military Objectives)") module, select desired options (e.g. Light Inf, Battalion Strength) and an OPFOR faction. Type the name of the BLUFOR base marker into the Blacklist box (BLUFOR_1)
+2. Place a [Military Placement (Civilian Objectives)](offline_stub) "Military Placement (Civilian Objectives)") module and select desired options. Once again, type the name of the BLUFOR base marker into the Blacklist box (BLUFOR_1)
 3. Place an [Military AI Commander](Military_AI_Commander "Military AI Commander") module, set it to OPFOR and select Occupy mode
 4. Sync the OPFOR Mil Placement and Civ Placement modules to your OPFOR AI Commander module
-5. Place a [Military CQB](CQB "CQB") module, set the OPFOR faction and sync it to the [Military Placement (Civilian Objectives)](Military_Placement__Civilian_Objectives) "Military Placement (Civilian Objectives)")
+5. Place a [Military CQB](CQB "CQB") module, set the OPFOR faction and sync it to the [Military Placement (Civilian Objectives)](offline_stub) "Military Placement (Civilian Objectives)")
 
 ### Start the Invasion
 
@@ -53,6 +53,6 @@ Now add some OPFOR occupying the rest of the map
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Quickstart&oldid=2094](Quickstart)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Tutorials](Category_Tutorials "Category:Tutorials")
+* [Tutorials](offline_stub "Category:Tutorials")

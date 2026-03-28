@@ -1,6 +1,6 @@
-[![](assets_180px-ALIVE_toughbook.png)](File:ALIVE_toughbook.png)
+[![](offline_stub)](File:ALIVE_toughbook.png)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:ALIVE_toughbook.png "Enlarge")
+[![](offline_stub)](File:ALIVE_toughbook.png "Enlarge")
 
 ALiVE Combat Support Tablet object classname: ALiVE_Tablet
 
@@ -22,7 +22,7 @@ ALiVE Player Support modules provide a suite of tools for players to use for Com
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=ALiVE_Player&oldid=2015](ALiVE_Player)’
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
-* [War Room](Category_War_Room "Category:War Room")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")
+* [War Room](offline_stub "Category:War Room")

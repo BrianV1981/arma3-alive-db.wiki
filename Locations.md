@@ -10,6 +10,6 @@ Preview in editor. Take a screenshot (e.g. with Fraps) then repeat with each of 
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Locations&oldid=1631](Locations)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Tutorials](Category_Tutorials "Category:Tutorials")
+* [Tutorials](offline_stub "Category:Tutorials")

@@ -50,7 +50,7 @@ Based on the original Improvised Explosive Device generator by Tupolov, this mod
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=IED&oldid=2545](IED)’
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
-* [War Room](Category_War_Room "Category:War Room")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")
+* [War Room](offline_stub "Category:War Room")

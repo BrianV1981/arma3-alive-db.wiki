@@ -86,7 +86,7 @@ Using the Indexing Object Viewer, you should select all the categories that appl
 
 A count of the number of objects to be categorised as at the bottom of the screen alongside the ArmA3 model name for reference. The model name gives a useful indication of the type of object you are looking at.
 
-[![Objectview.png](assets_640px-Objectview.png)](File:Objectview.png)
+[![Objectview.png](offline_stub)](File:Objectview.png)
 
 * Blacklist - objects that have no relevance and will be removed from the index (e.g. clutter, carts, boxes, pipes, wood blocks etc)
 

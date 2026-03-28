@@ -16,7 +16,7 @@ The Battlefield Logistics System is responsible for maintaining operational effe
 
 *Fixed* - Static selection of logistics insertion point. LOGCOM will find the closest High Priority Military Objective to the location of the Logistics module on the map. This must be held by Friendly Forces. If the location is lost, Logistics will cease to function until the objective is recaptured. The objective must be under side control and in "reserve".
 
-* Tip: use [Military Placement (Custom Objectives)](Military_Placement__Custom_Objectives) "Military Placement (Custom Objectives)") set to very high priority (e.g. 999) to set a custom fixed insertion point.
+* Tip: use [Military Placement (Custom Objectives)](offline_stub) "Military Placement (Custom Objectives)") set to very high priority (e.g. 999) to set a custom fixed insertion point.
 
 **Force Pool**
 
@@ -112,7 +112,7 @@ specops    |       20 |       0-6 |        0-6 |     0-4 |   6 |      20
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Military_Logistics&oldid=2539](Military_Logistics)’
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
-* [Logistics Modules](Category_Logistics_Modules "Category:Logistics Modules")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")
+* [Logistics Modules](offline_stub "Category:Logistics Modules")

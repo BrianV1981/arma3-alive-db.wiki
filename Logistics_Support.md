@@ -1,6 +1,6 @@
 |  |  |
 | --- | --- |
-| [Icon sys rwg.png](File_Icon_sys_rwg.png) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
+| [Icon sys rwg.png](offline_stub) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
 
 # How It Works
 
@@ -31,7 +31,7 @@ Madbull posted this useful script addition for R3F Logistics on the BI Forums. I
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Logistics_Support&oldid=2533](Logistics_Support)’
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
-* [War Room](Category_War_Room "Category:War Room")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")
+* [War Room](offline_stub "Category:War Room")

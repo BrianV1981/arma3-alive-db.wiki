@@ -9,7 +9,7 @@
 | Page content language | British English (en-gb) |
 | Indexing by robots | Allowed |
 | Number of views | 18,452 |
-| [Number of redirects to this page](Special_WhatLinksHere_Wiki_Templates "Special:WhatLinksHere/Wiki Templates") | 0 |
+| [Number of redirects to this page](offline_stub "Special:WhatLinksHere/Wiki Templates") | 0 |
 | Counted as a content page | Yes |
 
 ## Page protection
@@ -23,9 +23,9 @@
 
 |  |  |
 | --- | --- |
-| Page creator | [Gunny](User_Gunny "User:Gunny") ([Talk](User_talk_Gunny "User talk:Gunny (page does not exist)") | [contribs](Special_Contributions_Gunny "Special:Contributions/Gunny")) |
+| Page creator | [Gunny](offline_stub "User:Gunny") ([Talk](offline_stub "User talk:Gunny (page does not exist)") | [contribs](offline_stub "Special:Contributions/Gunny")) |
 | Date of page creation | [09:34, 27 January 2014](Wiki_Templates "Wiki Templates") |
-| Latest editor | [Friznit](User_Friznit "User:Friznit (page does not exist)") ([Talk](User_talk_Friznit "User talk:Friznit (page does not exist)") | [contribs](Special_Contributions_Friznit "Special:Contributions/Friznit")) |
+| Latest editor | [Friznit](offline_stub "User:Friznit (page does not exist)") ([Talk](offline_stub "User talk:Friznit (page does not exist)") | [contribs](offline_stub "Special:Contributions/Friznit")) |
 | Date of latest edit | [13:16, 18 September 2015](Wiki_Templates "Wiki Templates") |
 | Total number of edits | 10 |
 | Total number of distinct authors | 2 |
@@ -36,6 +36,6 @@
 
 |  |  |
 | --- | --- |
-| Transcluded templates (10) | Templates used on this page:   * [Template:Bad](Template_Bad "Template:Bad") ([view source](Template_Bad "Template:Bad")) * [Template:Module Data](Template_Module_Data "Template:Module Data") ([view source](Template_Module_Data "Template:Module Data")) * [Template:Module MilCivPlacement](Template_Module_MilCivPlacement "Template:Module MilCivPlacement") ([view source](Template_Module_MilCivPlacement "Template:Module MilCivPlacement")) * [Template:Module MilPlacement](Template_Module_MilPlacement "Template:Module MilPlacement") ([view source](Template_Module_MilPlacement "Template:Module MilPlacement")) * [Template:Module OPCOM](Template_Module_OPCOM "Template:Module OPCOM") ([view source](Template_Module_OPCOM "Template:Module OPCOM")) * [Template:Module Profiler](Template_Module_Profiler "Template:Module Profiler") ([view source](Template_Module_Profiler "Template:Module Profiler")) * [Template:Module Support](Template_Module_Support "Template:Module Support") ([view source](Template_Module_Support "Template:Module Support")) * [Template:Note](Template_Note "Template:Note") ([view source](Template_Note "Template:Note")) * [Template:Partof Civilian](Template_Partof_Civilian "Template:Partof Civilian") ([view source](Template_Partof_Civilian "Template:Partof Civilian")) * [Template:Partof Military](Template_Partof_Military "Template:Partof Military") ([view source](Template_Partof_Military "Template:Partof Military")) |
+| Transcluded templates (10) | Templates used on this page:   * [Template:Bad](offline_stub "Template:Bad") ([view source](offline_stub "Template:Bad")) * [Template:Module Data](offline_stub "Template:Module Data") ([view source](offline_stub "Template:Module Data")) * [Template:Module MilCivPlacement](offline_stub "Template:Module MilCivPlacement") ([view source](offline_stub "Template:Module MilCivPlacement")) * [Template:Module MilPlacement](offline_stub "Template:Module MilPlacement") ([view source](offline_stub "Template:Module MilPlacement")) * [Template:Module OPCOM](offline_stub "Template:Module OPCOM") ([view source](offline_stub "Template:Module OPCOM")) * [Template:Module Profiler](offline_stub "Template:Module Profiler") ([view source](offline_stub "Template:Module Profiler")) * [Template:Module Support](offline_stub "Template:Module Support") ([view source](offline_stub "Template:Module Support")) * [Template:Note](offline_stub "Template:Note") ([view source](offline_stub "Template:Note")) * [Template:Partof Civilian](offline_stub "Template:Partof Civilian") ([view source](offline_stub "Template:Partof Civilian")) * [Template:Partof Military](offline_stub "Template:Partof Military") ([view source](offline_stub "Template:Partof Military")) |
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php/Wiki_Templates](Wiki_Templates)’

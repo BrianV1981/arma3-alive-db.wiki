@@ -18,10 +18,10 @@ Editing an existing addon: select the faction and change the side/flag but leave
 
 Generate Config: this will generate the config code for the entire faction, including any changes to unit loadouts and group configs. A complete faction config is required if you want to pack the config into a pbo to make an override addon.
 
-:   [![Onebit note.png](assets_Onebit_note.png)](File:Onebit_note.png) **Note:**  If you accidentally delete or change an existing faction don’t panic. Simply restart the mission and the config will be reloaded from the pbo.
+:   [![Onebit note.png](offline_stub)](File:Onebit_note.png) **Note:**  If you accidentally delete or change an existing faction don’t panic. Simply restart the mission and the config will be reloaded from the pbo.
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Faction_Editor&oldid=2523](Faction_Editor)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Factions](Category_Factions "Category:Factions")
+* [Factions](offline_stub "Category:Factions")

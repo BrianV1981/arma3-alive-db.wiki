@@ -17,6 +17,6 @@ Generate config: this will generate the group config code for any groups current
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Group_Editor&oldid=2232](Group_Editor)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Factions](Category_Factions "Category:Factions")
+* [Factions](offline_stub "Category:Factions")

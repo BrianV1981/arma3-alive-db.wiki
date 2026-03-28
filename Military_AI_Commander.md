@@ -5,7 +5,7 @@ Custom Objectives used to occupy a front line (Thanks to *Oktyabr* for this pic)
 | |  |  | | --- | --- | |  | **[ALiVE Military](ALiVE_Military "ALiVE Military")** | | |
 | Requirements: | Synced |
 | |  |  | | --- | --- | |  | **[Virtual AI System](Virtual_AI_System "Virtual AI System")** | |  |
-| |  |  | | --- | --- | |  | **[Military Placement (Mil Obj)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)")** | |  |
+| |  |  | | --- | --- | |  | **[Military Placement (Mil Obj)](offline_stub) "Military Placement (Military Objectives)")** | |  |
 | Optional: | Synced |
 | |  |  | | --- | --- | |  | **[Military Logistics](Military_Logistics "Military Logistics")** | |  |
 
@@ -71,7 +71,7 @@ The AI Commander can be stopped and started by syncing a trigger to the module. 
 
 **Custom Objectives**
 
-Additional objectives can be placed using the [Military Placement (Custom Objectives)](Military_Placement__Custom_Objectives) "Military Placement (Custom Objectives)") module synced to an AI Commander. Additionally, advanced editors can place a location gamelogic of any type on the map and sync it to the Commander module(s). Optionally put in init field of the gamelogic:
+Additional objectives can be placed using the [Military Placement (Custom Objectives)](offline_stub) "Military Placement (Custom Objectives)") module synced to an AI Commander. Additionally, advanced editors can place a location gamelogic of any type on the map and sync it to the Commander module(s). Optionally put in init field of the gamelogic:
 
 ```
 this setvariable ["size",150]; this setvariable ["priority", 500];
@@ -97,7 +97,7 @@ Occupation: 4 Attack, 1 Reserve, 5 Defend
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Military_AI_Commander&oldid=2364](Military_AI_Commander)’
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
-* [War Room](Category_War_Room "Category:War Room")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")
+* [War Room](offline_stub "Category:War Room")

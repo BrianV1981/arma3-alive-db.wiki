@@ -34,6 +34,6 @@ The ORBAT Creator **cannot save data to disk**, it can only export to clipboard.
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Key_Concepts&oldid=2249](Key_Concepts)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Factions](Category_Factions "Category:Factions")
+* [Factions](offline_stub "Category:Factions")

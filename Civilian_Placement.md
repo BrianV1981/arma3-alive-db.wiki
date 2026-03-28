@@ -32,6 +32,6 @@ ALiVE_PLACEMENT_CUSTOM_GROUPBLACKLIST = ["groupType_1","groupType_2","groupType_
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Civilian_Placement&oldid=2634](Civilian_Placement)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")

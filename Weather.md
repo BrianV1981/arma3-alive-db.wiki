@@ -1,10 +1,10 @@
 |  |  |
 | --- | --- |
-| [Icon nme SEP2.png](File_Icon_nme_SEP2.png) | **[ALiVE Ambience](ALiVE_Ambience "ALiVE Ambience")** |
+| [Icon nme SEP2.png](offline_stub) | **[ALiVE Ambience](ALiVE_Ambience "ALiVE Ambience")** |
 
-[![](assets_180px-Weather.PNG)](File:Weather.PNG)
+[![](offline_stub)](File:Weather.PNG)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:Weather.PNG "Enlarge")
+[![](offline_stub)](File:Weather.PNG "Enlarge")
 
 ALiVE Dynamic Weather Module
 
@@ -67,6 +67,6 @@ ALiVE uses the weather for the COUNTRY/CITY stated in the Real Weather Location 
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Weather&oldid=2379](Weather)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")

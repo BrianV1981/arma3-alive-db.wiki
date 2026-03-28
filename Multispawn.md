@@ -1,6 +1,6 @@
 |  |  |
 | --- | --- |
-| [Icon sys rwg.png](File_Icon_sys_rwg.png) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
+| [Icon sys rwg.png](offline_stub) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
 
 ## How It Works
 
@@ -45,6 +45,6 @@ In addition, Multispawn can provide immersive and varied respawn methods if sele
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Multispawn&oldid=1679](Multispawn)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")

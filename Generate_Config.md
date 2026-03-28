@@ -25,6 +25,6 @@ If you create new units, or edit the loadout of existing ones, then you will nee
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Generate_Config&oldid=2360](Generate_Config)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Factions](Category_Factions "Category:Factions")
+* [Factions](offline_stub "Category:Factions")

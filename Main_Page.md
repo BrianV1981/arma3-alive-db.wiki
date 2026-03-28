@@ -53,8 +53,8 @@ Module Schematic, many thanks to Mazza.
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Main_Page&oldid=2576](Main_Page)’
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
-* [War Room](Category_War_Room "Category:War Room")
-* [Tutorials](Category_Tutorials "Category:Tutorials")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")
+* [War Room](offline_stub "Category:War Room")
+* [Tutorials](offline_stub "Category:Tutorials")

@@ -1,6 +1,6 @@
-[![](assets_180px-ALIVE_toughbook.png)](File:ALIVE_toughbook.png)
+[![](offline_stub)](File:ALIVE_toughbook.png)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:ALIVE_toughbook.png "Enlarge")
+[![](offline_stub)](File:ALIVE_toughbook.png "Enlarge")
 
 ALiVE Combat Support Tablet object classname: ALiVE_Tablet
 

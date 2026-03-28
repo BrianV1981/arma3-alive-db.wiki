@@ -152,6 +152,6 @@ SUD_RU_typeMappings = [] call ALIVE_fnc_hashCreate;
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Declaring_Faction_Mappings&oldid=2177](Declaring_Faction_Mappings)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Tutorials](Category_Tutorials "Category:Tutorials")
+* [Tutorials](offline_stub "Category:Tutorials")

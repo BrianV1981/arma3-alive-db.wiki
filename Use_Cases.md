@@ -16,7 +16,7 @@
 3. Change the name/classname/side/flag and save.
 4. Now edit your new faction as desired.
 
-:   [![Onebit note.png](assets_Onebit_note.png)](File:Onebit_note.png) **Note:**  You will lose access to original faction for the duration of the session. Restart the mission to gain access to the original faction again.
+:   [![Onebit note.png](offline_stub)](File:Onebit_note.png) **Note:**  You will lose access to original faction for the duration of the session. Restart the mission to gain access to the original faction again.
 
 ### Create a new loadout for a unit that spawns in my mission (e.g. ALiVE CQB Spawns).
 
@@ -26,7 +26,7 @@
 4. Select the edited units and click Generate Config.
 5. Paste the output into the addon autogen tool and pack as an addon pbo.
 
-:   [![Onebit bad.png](assets_Onebit_bad.png)](File:Onebit_bad.png) **Note:** unit level overrides are not recommended. It is safer to make a copy of the whole faction and change the loadouts in the new custom faction.
+:   [![Onebit bad.png](offline_stub)](File:Onebit_bad.png) **Note:** unit level overrides are not recommended. It is safer to make a copy of the whole faction and change the loadouts in the new custom faction.
 
 ### Create a new group configuration for a group spawned into my mission (e.g. by ALiVE Mil_Placement).
 
@@ -72,6 +72,6 @@
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Use_Cases&oldid=2254](Use_Cases)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Factions](Category_Factions "Category:Factions")
+* [Factions](offline_stub "Category:Factions")

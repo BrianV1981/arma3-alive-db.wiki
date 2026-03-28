@@ -1,6 +1,6 @@
-[![](assets_400px-Wart.png)](File:Wart.png)
+[![](offline_stub)](File:Wart.png)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:Wart.png "Enlarge")
+[![](offline_stub)](File:Wart.png "Enlarge")
 
 AliVE War Room
 
@@ -22,6 +22,6 @@ ALiVE provides the option to store mission data locally using in-built Arma 3 fu
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=ALiVE_Data&oldid=2464](ALiVE_Data)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [War Room](Category_War_Room "Category:War Room")
+* [War Room](offline_stub "Category:War Room")

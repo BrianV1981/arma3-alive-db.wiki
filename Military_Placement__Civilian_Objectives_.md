@@ -18,7 +18,7 @@ The Military Placement (Civilian Objectives) module works almost identically to 
 
 ### Usage
 
-Place the Military Civilian Placement module in the editor. Optional parameters are the same as [Military Placement (Military Objectives)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)") module.
+Place the Military Civilian Placement module in the editor. Optional parameters are the same as [Military Placement (Military Objectives)](offline_stub) "Military Placement (Military Objectives)") module.
 
 ### Parameters
 
@@ -42,9 +42,9 @@ See the [TAOR](TAOR "TAOR") guide for further info.
 
 It is NOT possible to define custom start locations for Mil Placement to spawn AI. Units always require some kind of building within their TAOR. If you want to populate an empty area of the map a good work around is to place high priority custom objectives so OPCOM immediately sends units to those locations after game start.
 
-Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Military_Placement_(Civilian_Objectives)&oldid=2359](Military_Placement__Civilian_Objectives))’
+Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Military_Placement_(Civilian_Objectives)&oldid=2359](offline_stub))’
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
-* [Military Placement Modules](Category_Military_Placement_Modules "Category:Military Placement Modules")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")
+* [Military Placement Modules](offline_stub "Category:Military Placement Modules")

@@ -31,7 +31,7 @@ The Military Placement module creates a prioritised list of military objectives 
 
 * *Force Faction* BIS standard or custom factions can be entered in the text box. Custom units need to have groups properly configured for them to work with ALiVE. See [Supported Factions](Supported_Factions "Supported Factions") for a list of factions that are known to work with ALiVE. You can also manually map the faction groups if the configs are incorrectly defined. See [Declaring Faction Mappings](Declaring_Faction_Mappings "Declaring Faction Mappings") for further info.
 
-* *Create HQ* will force ALiVE to recognise the objective nearest to the Placement Module as a high priority objective. This will also be used as the primary logistics hub for [Military Logistics](Military_Logistics "Military Logistics"). Alternatively the HQ location can be set manually using [Military Placement (Custom Objectives)](Military_Placement__Custom_Objectives) "Military Placement (Custom Objectives)"). If a custom location is set, it is recommended to set the Create HQ option in Mil Placement (Military Objectives) to No.
+* *Create HQ* will force ALiVE to recognise the objective nearest to the Placement Module as a high priority objective. This will also be used as the primary logistics hub for [Military Logistics](Military_Logistics "Military Logistics"). Alternatively the HQ location can be set manually using [Military Placement (Custom Objectives)](offline_stub) "Military Placement (Custom Objectives)"). If a custom location is set, it is recommended to set the Create HQ option in Mil Placement (Military Objectives) to No.
 
 * *Create Field HQ* A field HQ is randomly chosen from the list of available ALiVE compositions. Mission makers can overwrite this by using *[ALiVE_compositions,"FieldHQ",["yourCompositionClass"]] call ALiVE_fnc_HashSet*.
 
@@ -49,7 +49,7 @@ See the [TAOR](TAOR "TAOR") turtorial for a more detailed guide on how these wor
 
 ## Editor Notes
 
-Military Placement always requires some kind of military building within the TAOR to spawn units. It is not possible to define custom spawn points. Use [Military Placement (Custom Objectives)](Military_Placement__Custom_Objectives) "Military Placement (Custom Objectives)") to spawn AI in user defined locations.
+Military Placement always requires some kind of military building within the TAOR to spawn units. It is not possible to define custom spawn points. Use [Military Placement (Custom Objectives)](offline_stub) "Military Placement (Custom Objectives)") to spawn AI in user defined locations.
 
 Any compositions that you build in the editor and save with your mission will be spawned by Mil Placement modules. Note that if they are named the same as an existing ALiVE composition, they will take precedence so you can effectively replace any standard ALiVE composition with your own.
 
@@ -63,8 +63,8 @@ ALiVE_PLACEMENT_CUSTOM_VEHICLEBLACKLIST = ["vehicleType_1","vehicleType_2","vehi
 ALiVE_PLACEMENT_CUSTOM_GROUPBLACKLIST = ["groupType_1","groupType_2","groupType_3"];
 ```
 
-Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Military_Placement_(Military_Objectives)&oldid=2237](Military_Placement__Military_Objectives))’
+Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Military_Placement_(Military_Objectives)&oldid=2237](offline_stub))’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")

@@ -2,11 +2,11 @@ The Military modules are the heart of ALiVE and provide a simple yet highly flex
 
 ## Military Placement & Objectives
 
-* **[Military Placement (Military Objectives)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)")** Places military groups and also defines military objectives for a [Military AI Commander](Military_AI_Commander "Military AI Commander").
+* **[Military Placement (Military Objectives)](offline_stub) "Military Placement (Military Objectives)")** Places military groups and also defines military objectives for a [Military AI Commander](Military_AI_Commander "Military AI Commander").
 
-* **[Military Placement (Civilian Objectives)](Military_Placement__Civilian_Objectives) "Military Placement (Civilian Objectives)")** Places military groups and also defines civilian infrastructure objectives a [Military AI Commander](Military_AI_Commander "Military AI Commander").
+* **[Military Placement (Civilian Objectives)](offline_stub) "Military Placement (Civilian Objectives)")** Places military groups and also defines civilian infrastructure objectives a [Military AI Commander](Military_AI_Commander "Military AI Commander").
 
-* **[Military Placement (Custom Objectives)](Military_Placement__Custom_Objectives) "Military Placement (Custom Objectives)")** Place a custom objective anywhere on the map, with an optional pre-configured composition model and occupying units.
+* **[Military Placement (Custom Objectives)](offline_stub) "Military Placement (Custom Objectives)")** Place a custom objective anywhere on the map, with an optional pre-configured composition model and occupying units.
 
 * **[Military Close Quarters Battle](CQB "CQB")** The Military CQB module populates towns and built up areas with AI garrisons & patrols. Alternatively, syncing this module to a [Military AI Commander](Military_AI_Commander "Military AI Commander") set to [Asymmetric](Insurgency "Insurgency") will garrison his installations.
 
@@ -30,6 +30,6 @@ The Military modules are the heart of ALiVE and provide a simple yet highly flex
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=ALiVE_Military&oldid=2477](ALiVE_Military)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Military Placement Modules](Category_Military_Placement_Modules "Category:Military Placement Modules")
+* [Military Placement Modules](offline_stub "Category:Military Placement Modules")

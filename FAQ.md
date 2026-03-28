@@ -40,7 +40,7 @@ In the CAS module there is a field for spawn height - be sure to use ASL not ATL
 
 ALiVE is designed to spawn credibly realistic force compositions based on GENFOR combined arms tactics with simple modifiers that influence what type of battle group you will encounter, whilst keeping a reasonably balanced combined arms battelgroup. However, you can choose to override this by entering a maximum number of groups of each type or setting them to 0 to prevent them spawning at all.
 
-Advanced users can create [Custom Blacklists](Custom_Blacklists "Custom Blacklists") by editing *staticData.sqf*, or customise group types by [Declaring Faction Mappings](Declaring_Faction_Mappings "Declaring Faction Mappings"), or create an entirely custom faction with the [Orbat_Tool](Orbat_Tool "Orbat Tool (page does not exist)").
+Advanced users can create [Custom Blacklists](Custom_Blacklists "Custom Blacklists") by editing *staticData.sqf*, or customise group types by [Declaring Faction Mappings](Declaring_Faction_Mappings "Declaring Faction Mappings"), or create an entirely custom faction with the [Orbat_Tool](offline_stub "Orbat Tool (page does not exist)").
 
 ### What do the numbers mean (50|150) next to the placement modules in debug?
 
@@ -113,7 +113,7 @@ Advanced users can set up their own local instance of CouchDB.
 
 ### How do I get a community made faction to work with the ALiVE modules?
 
-Check if the mod is on the [known working faction list](Supported_Factions "Supported Factions") or load it with the [Orbat_Tool](Orbat_Tool "Orbat Tool (page does not exist)") to see which groups are compatible with ALiVE.
+Check if the mod is on the [known working faction list](Supported_Factions "Supported Factions") or load it with the [Orbat_Tool](offline_stub "Orbat Tool (page does not exist)") to see which groups are compatible with ALiVE.
 
 If you are the author of a unit mod working with ALiVE, please take a look at the [config standardisation page](Unit_Mod_Config_Standardisation "Unit Mod Config Standardisation")
 
@@ -125,7 +125,7 @@ If the map is not on the list you can request it be looked at by a ALiVE dev on 
 
 ### How do I define a custom objective for Military AI Commanders?
 
-See the [Military Placement (Custom Objectives)](Military_Placement__Custom_Objectives) "Military Placement (Custom Objectives)") module.
+See the [Military Placement (Custom Objectives)](offline_stub) "Military Placement (Custom Objectives)") module.
 
 Advanced Mission Editors can use the following script command to add Objectives: [_OPCOM,"addObjective",[_id, _pos, _size]] call ALiVE_fnc_OPCOM
 
@@ -164,6 +164,6 @@ There are a couple of methods. The simplest is to follow the Advanced Vehicle Pl
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=FAQ&oldid=2403](FAQ)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Tutorials](Category_Tutorials "Category:Tutorials")
+* [Tutorials](offline_stub "Category:Tutorials")

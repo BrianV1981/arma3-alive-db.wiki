@@ -12,12 +12,12 @@ Missions and scenarios posted here are contributions from the community and not 
 
 ### ALiVE Foursome
 
-[![Vcb briefing.jpg](.._images_400px-Vcb_briefing.jpg)](File:Vcb_briefing.jpg)
+[![Vcb briefing.jpg](offline_stub)](File:Vcb_briefing.jpg)
 
 * Author: ALiVE Dev Team
 * Type: TvT with AI
 * Situation: Following a surprise invasion of Altis by CSAT forces in recent weeks, a BLUFOR Task Force has arrived in theatre with the intention of linking up with local militia and removing the hostile threat.
-* See [Missions & Tasks](ALiVE_Foursome "ALiVE Foursome") for further info.
+* See [Missions & Tasks](offline_stub "ALiVE Foursome") for further info.
 * Download: Available in the ALiVE download on PlayWithSix or Armaholic.
 
 ---

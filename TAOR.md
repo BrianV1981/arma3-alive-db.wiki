@@ -1,6 +1,6 @@
 |  |  |
 | --- | --- |
-| [Icon mil opcom.png](File_Icon_mil_opcom.png) | **[ALiVE Military](ALiVE_Military "ALiVE Military")** |
+| [Icon mil opcom.png](offline_stub) | **[ALiVE Military](ALiVE_Military "ALiVE Military")** |
 
 ## Contents
 
@@ -18,9 +18,9 @@ In ALiVE, TAOR markers can be placed on the map to include a number of tactical 
 
 ## Place the Markers
 
-[![](assets_180px-MP_Markers.PNG)](File:MP_Markers.PNG)
+[![](offline_stub)](File:MP_Markers.PNG)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:MP_Markers.PNG "Enlarge")
+[![](offline_stub)](File:MP_Markers.PNG "Enlarge")
 
 In this example, there are three TAOR markers placed on the map labelled RED, BLUE and PANAGIA
 
@@ -34,9 +34,9 @@ Tip: Use colouring to make it easy to identify which TAOR is assigned to each si
 
 ## Place the Modules
 
-[![](assets_180px-Mil_Placement.PNG)](File:Mil_Placement.PNG)
+[![](offline_stub)](File:Mil_Placement.PNG)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:Mil_Placement.PNG "Enlarge")
+[![](offline_stub)](File:Mil_Placement.PNG "Enlarge")
 
 Mil Placement (Civ Obj) module setup to place a Company of Light Inf in the RED TAOR
 
@@ -46,9 +46,9 @@ In this scenario, we want OPFOR and BLUFOR to fight it out over the central Pana
 
 ## Check Objectives
 
-[![](assets_180px-MP_Debug.PNG)](File:MP_Debug.PNG)
+[![](offline_stub)](File:MP_Debug.PNG)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:MP_Debug.PNG "Enlarge")
+[![](offline_stub)](File:MP_Debug.PNG "Enlarge")
 
 Debug view showing the objectives defined by each Placement module
 
@@ -56,9 +56,9 @@ A good tip is to turn Debug on each Placement module and preview the mission to 
 
 ## Synchronise Military AI Commander
 
-[![](assets_180px-MP_OPCOM.png)](File:MP_OPCOM.png)
+[![](offline_stub)](File:MP_OPCOM.png)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:MP_OPCOM.png "Enlarge")
+[![](offline_stub)](File:MP_OPCOM.png "Enlarge")
 
 OPCOM synced to Placement Modules
 
@@ -68,6 +68,6 @@ The great flexibility of ALiVE is that you can change this scenario completely, 
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=TAOR&oldid=2180](TAOR)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Tutorials](Category_Tutorials "Category:Tutorials")
+* [Tutorials](offline_stub "Category:Tutorials")

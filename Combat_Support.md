@@ -1,6 +1,6 @@
 |  |  |
 | --- | --- |
-| [Icon sys rwg.png](File_Icon_sys_rwg.png) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
+| [Icon sys rwg.png](offline_stub) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
 
 ## Contents
 
@@ -13,9 +13,9 @@
 
 Provides access to a number of Combat Support, Combat Service Support and Transport elements for the player, including Offensive Support from Artillery and Mortars, Close Air Support from Attack Helicopters or Fast Air, and Tactical Transport from Support Helicopters or Transport Aircraft. These units are controlled exclusively by the player and will not be used by OPCOM.
 
-[![](assets_200px-CombatSpt.PNG)](File:CombatSpt.PNG)
+[![](offline_stub)](File:CombatSpt.PNG)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:CombatSpt.PNG "Enlarge")
+[![](offline_stub)](File:CombatSpt.PNG "Enlarge")
 
 Combat Support Module Placement
 
@@ -89,6 +89,6 @@ The CAS and Transport modules are designed to be used with aircraft. Although it
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Combat_Support&oldid=2525](Combat_Support)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")

@@ -35,7 +35,7 @@ To restrict objectives to a user-defined TAOR, place a named area marker coverin
 
 ## Editor Notes
 
-Military Placement always requires some kind of military building within the TAOR to spawn units. It is not possible to define custom spawn points for MP. Use [Custom Objective Placement](Custom_Objective_Placement "Custom Objective Placement (page does not exist)") to spawn AI in user defined locations.
+Military Placement always requires some kind of military building within the TAOR to spawn units. It is not possible to define custom spawn points for MP. Use [Custom Objective Placement](offline_stub "Custom Objective Placement (page does not exist)") to spawn AI in user defined locations.
 
 TAOR and Blacklist markers must be Squares or Circles. Due to some kind of strange BIS dark magic, ellipses (ovals) do not work.
 

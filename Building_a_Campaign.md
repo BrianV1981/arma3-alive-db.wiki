@@ -39,13 +39,13 @@ Atts:
 
 Next up, create a mission in the editor.
 
-* As a minimum you need to place one playable unit and a marker named *respawn_west* as well as the [ALiVE (Required)](ALiVE__Required) "ALiVE (Required)") and [Virtual AI System](Virtual_AI_System "Virtual AI System") modules.
+* As a minimum you need to place one playable unit and a marker named *respawn_west* as well as the [ALiVE (Required)](offline_stub) "ALiVE (Required)") and [Virtual AI System](Virtual_AI_System "Virtual AI System") modules.
 
-[![OpTH.jpg](assets_180px-OpTH.jpg)](File:OpTH.jpg)
+[![OpTH.jpg](offline_stub)](File:OpTH.jpg)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:OpTH.jpg "Enlarge")
+[![](offline_stub)](File:OpTH.jpg "Enlarge")
 
-* Place down an [Military Placement (Military Objectives)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)") and [Military Placement (Civilian Objectives)](Military_Placement__Civilian_Objectives) "Military Placement (Civilian Objectives)") with debug on. Hit Preview and screenshot the results. This provides a useful reference of all the Objectives on the map. If there are any massive gaps in areas where players are likely to go, you can fill them in with one of the premade [Military Placement (Custom Objectives)](Military_Placement__Custom_Objectives) "Military Placement (Custom Objectives)") like road blocks, field camps, heli FARPs either manually or using the Random Camps option.
+* Place down an [Military Placement (Military Objectives)](offline_stub) "Military Placement (Military Objectives)") and [Military Placement (Civilian Objectives)](offline_stub) "Military Placement (Civilian Objectives)") with debug on. Hit Preview and screenshot the results. This provides a useful reference of all the Objectives on the map. If there are any massive gaps in areas where players are likely to go, you can fill them in with one of the premade [Military Placement (Custom Objectives)](offline_stub) "Military Placement (Custom Objectives)") like road blocks, field camps, heli FARPs either manually or using the Random Camps option.
 
 * Define [TAOR](TAOR "TAOR") zones on the map for each faction group. In the video example, I've placed 3 very large rectangles covering East, Centre and West of the map (coloured Orange, Red and Brown for easy reference) and a fourth Blue rectangle covering the start base for BLUFOR.
 
@@ -88,6 +88,6 @@ Mission: Patrol within boundaries to find enemy locations and determine strength
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Building_a_Campaign&oldid=1963](Building_a_Campaign)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Tutorials](Category_Tutorials "Category:Tutorials")
+* [Tutorials](offline_stub "Category:Tutorials")

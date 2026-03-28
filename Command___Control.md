@@ -1,6 +1,6 @@
 |  |  |
 | --- | --- |
-| [Icon sys rwg.png](File_Icon_sys_rwg.png) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
+| [Icon sys rwg.png](offline_stub) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
 
 ## Contents
 
@@ -18,9 +18,9 @@
 
 C2ISTAR provides a set of tools for the player to use for Command & Control as well as Intelligence, Surveillance, Target Acquisition and Reconnaissance functions.
 
-[![](assets_200px-ComdActions.PNG)](File:ComdActions.PNG)
+[![](offline_stub)](File:ComdActions.PNG)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:ComdActions.PNG "Enlarge")
+[![](offline_stub)](File:ComdActions.PNG "Enlarge")
 
 Access C2ISTAR via *Commander Actions* in the ALiVE Interaction menu
 
@@ -32,9 +32,9 @@ Access C2ISTAR via *Commander Actions* in the ALiVE Interaction menu
 
 ### Personnel
 
-[![](assets_200px-GrpMgr.PNG)](File:GrpMgr.PNG)
+[![](offline_stub)](File:GrpMgr.PNG)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:GrpMgr.PNG "Enlarge")
+[![](offline_stub)](File:GrpMgr.PNG "Enlarge")
 
 Group Manager
 
@@ -44,9 +44,9 @@ The Group Manager is arranged in two duplicate columns showing all friendly grou
 
 ### Intel
 
-[![](assets_200px-AIComdObj.PNG)](File:AIComdObj.PNG)
+[![](offline_stub)](File:AIComdObj.PNG)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:AIComdObj.PNG "Enlarge")
+[![](offline_stub)](File:AIComdObj.PNG "Enlarge")
 
 Command Tablet displaying AI Commander's current battle plan
 
@@ -82,9 +82,9 @@ Green box with a question mark - enemy forces sighted in the area
 
 ### Logistics
 
-[![](assets_200px-Player_resupply.png)](File:Player_resupply.png)
+[![](offline_stub)](File:Player_resupply.png)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:Player_resupply.png "Enlarge")
+[![](offline_stub)](File:Player_resupply.png "Enlarge")
 
 Player Combat Logistics Dialogue
 
@@ -122,9 +122,9 @@ The Task Manager enables player commanders to create missions and tasks or choos
 
 ### Operations
 
-[![](assets_200px-OpsTab_WP.PNG)](File:OpsTab_WP.PNG)
+[![](offline_stub)](File:OpsTab_WP.PNG)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:OpsTab_WP.PNG "Enlarge")
+[![](offline_stub)](File:OpsTab_WP.PNG "Enlarge")
 
 Take control of AI Groups via the Operations Tablet
 
@@ -138,9 +138,9 @@ Once a group runs out of waypoints it will go static and after a short period of
 
 ### Military Reports
 
-[![](assets_200px-SPOTREP.PNG)](File:SPOTREP.PNG)
+[![](offline_stub)](File:SPOTREP.PNG)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:SPOTREP.PNG "Enlarge")
+[![](offline_stub)](File:SPOTREP.PNG "Enlarge")
 
 Advanced Markers & SPOTREP
 
@@ -148,9 +148,9 @@ ALiVE's Tactical Reporting suite includes support for Spot Reports (such as SALT
 
 **Advanced Markers & SPOTREPs:** APP6a military markers can be placed by Ctrl-Left Clicking on the map screen. Checking the SPOTREP box will open a sub menu to add a hasty SALTA report (Situation, Activity, Location, Time, Friendly Action). Ctrl-Right Click the marker to delete it.
 
-[![](assets_200px-SITREP.PNG)](File:SITREP.PNG)
+[![](offline_stub)](File:SITREP.PNG)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:SITREP.PNG "Enlarge")
+[![](offline_stub)](File:SITREP.PNG "Enlarge")
 
 Situation Report
 
@@ -160,6 +160,6 @@ Situation Report
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Command_%26_Control&oldid=2639](Command___Control)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")

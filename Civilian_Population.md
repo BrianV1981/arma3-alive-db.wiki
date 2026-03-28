@@ -1,10 +1,10 @@
 | Part of: | |
 | --- | --- |
-| |  |  | | --- | --- | | [Icon sys AISkill.png](File_Icon_sys_AISkill.png) | **[ALiVE Civilian](ALiVE_Civilian "ALiVE Civilian")** | | |
+| |  |  | | --- | --- | | [Icon sys AISkill.png](offline_stub) | **[ALiVE Civilian](ALiVE_Civilian "ALiVE Civilian")** | | |
 
 ## How It Works
 
-[![Civilian Population Module](assets_Alive_Civilian_Population_module.png)](File:Alive_Civilian_Population_module.png)
+[![Civilian Population Module](offline_stub)](File:Alive_Civilian_Population_module.png)
 
 Civilian Population Module
 
@@ -58,7 +58,7 @@ Simply place Civilian Population module in the editor and choose the settings as
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Civilian_Population&oldid=2578](Civilian_Population)’
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
-* [Civilian Modules](Category_Civilian_Modules "Category:Civilian Modules (page does not exist)")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")
+* [Civilian Modules](offline_stub "Category:Civilian Modules (page does not exist)")

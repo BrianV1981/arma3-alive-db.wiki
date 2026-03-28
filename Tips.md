@@ -3,6 +3,6 @@
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Tips&oldid=1638](Tips)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Tutorials](Category_Tutorials "Category:Tutorials")
+* [Tutorials](offline_stub "Category:Tutorials")

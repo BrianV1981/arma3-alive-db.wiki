@@ -17,6 +17,6 @@ Generate config: this will generate the unit config code for any units currently
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Unit_Editor&oldid=2257](Unit_Editor)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Factions](Category_Factions "Category:Factions")
+* [Factions](offline_stub "Category:Factions")

@@ -50,6 +50,6 @@ A faction/group/unit config packed into a pbo and run as an addon does not requi
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Fequently_Asked_Questions&oldid=2255](Fequently_Asked_Questions)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Factions](Category_Factions "Category:Factions")
+* [Factions](offline_stub "Category:Factions")

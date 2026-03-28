@@ -82,6 +82,6 @@ Note that launching aircraft from USS Freedom on Malden currently appears extrem
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Military_Air_Component_Commander&oldid=2528](Military_Air_Component_Commander)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")

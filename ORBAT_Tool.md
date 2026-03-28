@@ -1,8 +1,8 @@
 ALiVE Order of Battle Creator is an in game tool that enables users to change the loadout of individual units, create and edit group configurations or build entirely new factions from scratch without having to learn the complexities of ArmA config editing.
 
-[![](assets_180px-Concept.PNG)](File:Concept.PNG)
+[![](offline_stub)](File:Concept.PNG)
 
-[![](_wiki_skins_common_images_magnify-clip.png)](File:Concept.PNG "Enlarge")
+[![](offline_stub)](File:Concept.PNG "Enlarge")
 
 Design concept wireframe
 
@@ -37,6 +37,6 @@ The interface has 4 main elements accessed via the buttons in the top right. Eac
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=ORBAT_Tool&oldid=2593](ORBAT_Tool)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Factions](Category_Factions "Category:Factions")
+* [Factions](offline_stub "Category:Factions")

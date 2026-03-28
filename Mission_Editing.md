@@ -60,7 +60,7 @@ A quick overview of the editor modules. See the rest of the wiki for more detail
 
 ## Videos
 
-:   [![Onebit note.png](assets_Onebit_note.png)](File:Onebit_note.png) **Note:** Due to the changing nature of ALiVE during the development process, videos of the modules shown may not be up to date but the underlying principles remain the same.
+:   [![Onebit note.png](offline_stub)](File:Onebit_note.png) **Note:** Due to the changing nature of ALiVE during the development process, videos of the modules shown may not be up to date but the underlying principles remain the same.
 
 ### Older Videos
 
@@ -134,6 +134,6 @@ Friznit's Over Nine Thousand profiles demo on Reshmaan
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Mission_Editing&oldid=2496](Mission_Editing)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Tutorials](Category_Tutorials "Category:Tutorials")
+* [Tutorials](offline_stub "Category:Tutorials")

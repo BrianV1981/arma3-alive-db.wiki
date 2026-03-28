@@ -88,7 +88,7 @@ Civilian
 
 ## NLD OPFOR
 
-[![NLDOPFOR.png](assets_300px-NLDOPFOR.png)](File:NLDOPFOR.png)
+[![NLDOPFOR.png](offline_stub)](File:NLDOPFOR.png)
 
 * [NLS Units: OPFOR](https://forums.bistudio.com/topic/187821-nld-units-opfor/?p=2998499)
 
@@ -99,7 +99,7 @@ Civilian
 
 ## RHS Escalation
 
-[![Rhslogo.png](assets_300px-Rhslogo.png)](File:Rhslogo.png)
+[![Rhslogo.png](offline_stub)](File:Rhslogo.png)
 
 * [RHS Escalation](http://rhsmods.org/)
 
@@ -127,7 +127,7 @@ SAF
 
 ## AGRESSORS v1.5 - Made for ALiVE
 
-[![Aggressors.png](assets_Aggressors.png)](File:Aggressors.png)
+[![Aggressors.png](offline_stub)](File:Aggressors.png)
 
 * [AGRESSORS](http://forums.bistudio.com/showthread.php?172069-Arma3-AGGRESSORS)
 * Eastern European Rebels Faction: caf_ag_eeur_r
@@ -138,7 +138,7 @@ SAF
 
 ## suddens East vs West
 
-[![Evw.jpg](assets_Evw.jpg)](File:Evw.jpg)
+[![Evw.jpg](offline_stub)](File:Evw.jpg)
 
 * [East vs West](http://forums.bistudio.com/showthread.php?174119-East-vs-West-(OFP-inspired-mod))
 * NATO: SUD_NATO
@@ -146,7 +146,7 @@ SAF
 
 ## The Eridanus Insurection
 
-[![TEI.png](assets_TEI.png)](File:TEI.png)
+[![TEI.png](offline_stub)](File:TEI.png)
 
 * [The Eridanus Insurection](http://forums.bistudio.com/showthread.php?177321-The-Eridanus-Insurrection-An-Arma-3-Total-Modication)
 * Insurrectionists: TEI_Ins
@@ -566,6 +566,6 @@ Armaholic- <http://www.armaholic.com/page.php?id=32802>
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Supported_Factions&oldid=2543](Supported_Factions)’
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Factions](Category_Factions "Category:Factions")
+* [Factions](offline_stub "Category:Factions")

@@ -9,7 +9,7 @@
 | Page content language | British English (en-gb) |
 | Indexing by robots | Allowed |
 | Number of views | 8,522 |
-| [Number of redirects to this page](Special_WhatLinksHere_Advanced_Tutorial "Special:WhatLinksHere/Advanced Tutorial") | 0 |
+| [Number of redirects to this page](offline_stub "Special:WhatLinksHere/Advanced Tutorial") | 0 |
 
 ## Page protection
 
@@ -22,9 +22,9 @@
 
 |  |  |
 | --- | --- |
-| Page creator | [Friznit](User_Friznit "User:Friznit (page does not exist)") ([Talk](User_talk_Friznit "User talk:Friznit (page does not exist)") | [contribs](Special_Contributions_Friznit "Special:Contributions/Friznit")) |
+| Page creator | [Friznit](offline_stub "User:Friznit (page does not exist)") ([Talk](offline_stub "User talk:Friznit (page does not exist)") | [contribs](offline_stub "Special:Contributions/Friznit")) |
 | Date of page creation | [07:40, 8 April 2020](Advanced_Tutorial "Advanced Tutorial") |
-| Latest editor | [Friznit](User_Friznit "User:Friznit (page does not exist)") ([Talk](User_talk_Friznit "User talk:Friznit (page does not exist)") | [contribs](Special_Contributions_Friznit "Special:Contributions/Friznit")) |
+| Latest editor | [Friznit](offline_stub "User:Friznit (page does not exist)") ([Talk](offline_stub "User talk:Friznit (page does not exist)") | [contribs](offline_stub "Special:Contributions/Friznit")) |
 | Date of latest edit | [16:33, 8 April 2020](Advanced_Tutorial "Advanced Tutorial") |
 | Total number of edits | 2 |
 | Total number of distinct authors | 1 |

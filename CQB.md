@@ -2,8 +2,8 @@
 | --- | --- |
 | |  |  | | --- | --- | |  | **[ALiVE Military](ALiVE_Military "ALiVE Military")** | | |
 | Optional | Synced |
-| |  |  | | --- | --- | |  | **[Military Placement (Mil Obj)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)")** | | Optional |
-| |  |  | | --- | --- | |  | **[Military Placement (Civ Obj)](Military_Placement__Civilian_Objectives) "Military Placement (Civilian Objectives)")** | | Optional |
+| |  |  | | --- | --- | |  | **[Military Placement (Mil Obj)](offline_stub) "Military Placement (Military Objectives)")** | | Optional |
+| |  |  | | --- | --- | |  | **[Military Placement (Civ Obj)](offline_stub) "Military Placement (Civilian Objectives)")** | | Optional |
 
 :   **Note:**  CQB Density Settings of over 10% may cause very long load times, especially on large heavily urbanised maps with enterable buildings such as Altis!
 
@@ -63,7 +63,7 @@ ALIVE_Building_Blacklist = ["some_archway","some_building_1","some_building_2"];
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=CQB&oldid=2588](CQB)’
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [ALiVE Modules](Category_ALiVE_Modules "Category:ALiVE Modules")
-* [War Room](Category_War_Room "Category:War Room")
+* [ALiVE Modules](offline_stub "Category:ALiVE Modules")
+* [War Room](offline_stub "Category:War Room")
