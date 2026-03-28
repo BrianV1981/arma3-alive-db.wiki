@@ -33,7 +33,7 @@ Simply place ALiVE (Required) in the editor and choose the settings as desired. 
 
 * ***Disable Admin Actions:*** Turns off the admin actions such as ghosting, teleport and debug functions.
 
-* ***Autopause:*** Freezes all active ALiVE modules when no players are connected to the server. For more control over pausing modules, see [Script Snippets](http://alivemod.com/wiki/index.php/Script_Snippets#Pausing_Modules).
+* ***Autopause:*** Freezes all active ALiVE modules when no players are connected to the server. For more control over pausing modules, see [Script Snippets](Script_Snippets#pausing-modules).
 
 * ***Garbage Collector:*** The cycle time and lower threshold for when GC kicks in can be set here. Set to -1 to disable GC completely.
 
