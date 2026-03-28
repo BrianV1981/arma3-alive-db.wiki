@@ -1,12 +1,8 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ALiVE Order of Battle Creator is an in game tool that enables users to change the loadout of individual units, create and edit group configurations or build entirely new factions from scratch without having to learn the complexities of ArmA config editing.
 
-[![](assets/180px-Concept.PNG)](File:Concept.PNG)
+[![](assets_180px-Concept.PNG)](File:Concept.PNG)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:Concept.PNG "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:Concept.PNG "Enlarge")
 
 Design concept wireframe
 

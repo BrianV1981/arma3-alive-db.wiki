@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 | Part of: | |
 | --- | --- |
 | |  |  | | --- | --- | |  | **[ALiVE Military](ALiVE_Military "ALiVE Military")** | | |
@@ -10,11 +6,11 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 
 ## Contents
 
-* [1 How It Works](#How_It_Works)
-  + [1.1 Usage](#Usage)
-  + [1.2 Parameters](#Parameters)
-* [2 TAOR & Blacklists](#TAOR_.26_Blacklists)
-* [3 Editor Notes](#Editor_Notes)
+* [1 How It Works](#how-it-works)
+  + [1.1 Usage](#usage)
+  + [1.2 Parameters](#parameters)
+* [2 TAOR & Blacklists](#taor-26-blacklists)
+* [3 Editor Notes](#editor-notes)
 
 ## How It Works
 
@@ -22,7 +18,7 @@ The Military Placement (Civilian Objectives) module works almost identically to 
 
 ### Usage
 
-Place the Military Civilian Placement module in the editor. Optional parameters are the same as [Military Placement (Military Objectives)](Military_Placement_(Military_Objectives) "Military Placement (Military Objectives)") module.
+Place the Military Civilian Placement module in the editor. Optional parameters are the same as [Military Placement (Military Objectives)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)") module.
 
 ### Parameters
 
@@ -46,7 +42,7 @@ See the [TAOR](TAOR "TAOR") guide for further info.
 
 It is NOT possible to define custom start locations for Mil Placement to spawn AI. Units always require some kind of building within their TAOR. If you want to populate an empty area of the map a good work around is to place high priority custom objectives so OPCOM immediately sends units to those locations after game start.
 
-Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Military_Placement_(Civilian_Objectives)&oldid=2359](Military_Placement_(Civilian_Objectives))’
+Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Military_Placement_(Civilian_Objectives)&oldid=2359](Military_Placement__Civilian_Objectives))’
 
 [Categories](Special_Categories "Special:Categories"):
 

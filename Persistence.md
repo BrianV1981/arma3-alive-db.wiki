@@ -1,20 +1,16 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 |  |  |
 | --- | --- |
-| [Icon sys data.png](File:Icon_sys_data.png) | **[ALiVE Data](ALiVE_Data "ALiVE Data")** |
+| [Icon sys data.png](File_Icon_sys_data.png) | **[ALiVE Data](ALiVE_Data "ALiVE Data")** |
 
 ## Contents
 
-* [1 How It Works](#How_It_Works)
-* [2 Configuring Module Persistence](#Configuring_Module_Persistence)
-* [3 Exiting and Shutting Down](#Exiting_and_Shutting_Down)
-* [4 Resetting Stats and Persistence](#Resetting_Stats_and_Persistence)
-* [5 Persistence Confidence Check](#Persistence_Confidence_Check)
-* [6 Persistence Script Commands](#Persistence_Script_Commands)
-* [7 Editor Notes](#Editor_Notes)
+* [1 How It Works](#how-it-works)
+* [2 Configuring Module Persistence](#configuring-module-persistence)
+* [3 Exiting and Shutting Down](#exiting-and-shutting-down)
+* [4 Resetting Stats and Persistence](#resetting-stats-and-persistence)
+* [5 Persistence Confidence Check](#persistence-confidence-check)
+* [6 Persistence Script Commands](#persistence-script-commands)
+* [7 Editor Notes](#editor-notes)
 
 ## How It Works
 
@@ -26,15 +22,15 @@ ALIVE Persistence stores mission and player data either locally or in the cloud,
 
 Persistence is configurable on different modules, allowing mission makers and server admins to choose the level of mission data to be stored and recalled. To turn on persistence, choose the option in the relevant module. Persistence is OFF by default.
 
-[![Profiles](assets/50px-Icon_sys_profile.png)](File:Icon_sys_profile.png "Profiles") Virtual AI System persistence stores the state of all virtual AI profiles including current location and combat effectiveness.
+[![Profiles](assets_50px-Icon_sys_profile.png)](File:Icon_sys_profile.png "Profiles") Virtual AI System persistence stores the state of all virtual AI profiles including current location and combat effectiveness.
 
-[![OPCOM](assets/50px-Icon_mil_opcom.png)](File:Icon_mil_opcom.png "OPCOM") Military AI Commander persistence stores the current orders relating to each Objective. If AI Commander persistence is off when a server starts, the AI Comd will review the current state of assigned objectives based on the location of available units and issue fresh orders as normal.
+[![OPCOM](assets_50px-Icon_mil_opcom.png)](File:Icon_mil_opcom.png "OPCOM") Military AI Commander persistence stores the current orders relating to each Objective. If AI Commander persistence is off when a server starts, the AI Comd will review the current state of assigned objectives based on the location of available units and issue fresh orders as normal.
 
-[![CQB](assets/50px-Icon_cqb.png)](File:Icon_cqb.png "CQB") With Military CQB Persistence on, ambient CQB sectors are stored to DB (not individual CQB units). Players should take care clear a sector fully before a server restart. If not, the sector may still be considered occupied and fresh CQB units will spawn in that sector.
+[![CQB](assets_50px-Icon_cqb.png)](File:Icon_cqb.png "CQB") With Military CQB Persistence on, ambient CQB sectors are stored to DB (not individual CQB units). Players should take care clear a sector fully before a server restart. If not, the sector may still be considered occupied and fresh CQB units will spawn in that sector.
 
-[![Player](assets/50px-Icon_sys_rwg.png)](File:Icon_sys_rwg.png "Player") Player Persistence comes with the [ALiVE Player](ALiVE_Player "ALiVE Player") module and stores a large amount of player data to the database, including location, medical state and equipment. The module has a option to turn Database saving OFF. In this case Player data will be saved for the current mission only - once the game is restarted, the player states will be reset. This is useful for people who want player persistence for JIP or disconnected players but not between missions.
+[![Player](assets_50px-Icon_sys_rwg.png)](File:Icon_sys_rwg.png "Player") Player Persistence comes with the [ALiVE Player](ALiVE_Player "ALiVE Player") module and stores a large amount of player data to the database, including location, medical state and equipment. The module has a option to turn Database saving OFF. In this case Player data will be saved for the current mission only - once the game is restarted, the player states will be reset. This is useful for people who want player persistence for JIP or disconnected players but not between missions.
 
-[![Logistics](assets/50px-Icon_mil_ML.png)](File:Icon_mil_ML.png "Logistics") Player Logistics persistence is enabled by default and will store the location and contents of vehicles, objects and players. Vehicles and objects are saved when they are moved or accessed by a player using ALiVE [Logistics Support](Logistics_Support "Logistics Support").
+[![Logistics](assets_50px-Icon_mil_ML.png)](File:Icon_mil_ML.png "Logistics") Player Logistics persistence is enabled by default and will store the location and contents of vehicles, objects and players. Vehicles and objects are saved when they are moved or accessed by a player using ALiVE [Logistics Support](Logistics_Support "Logistics Support").
 
 ## Exiting and Shutting Down
 
@@ -73,7 +69,7 @@ Follow the Server Setup instructions in the War Room, ensuring your servers publ
 13. A hint to the right hand side should appear stating your web profile has been loaded, if not persistence has failed.
 14. If you have saved a previous mission, then you should be restored to your last location with your last loadout.
 
-To see an example of a mission that is successfully loaded and saved see [here](Database/Example_RPT)
+To see an example of a mission that is successfully loaded and saved see [here](Database_Example_RPT)
 
 ## Persistence Script Commands
 

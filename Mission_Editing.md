@@ -1,28 +1,24 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Contents
 
-* [1 Editor Modules](#Editor_Modules)
-  + [1.1 Core](#Core)
-  + [1.2 Civilian](#Civilian)
-  + [1.3 Military](#Military)
-  + [1.4 Player](#Player)
-* [2 Tutorials & Videos](#Tutorials_.26_Videos)
-  + [2.1 Videos](#Videos)
-    - [2.1.1 Older Videos](#Older_Videos)
-    - [2.1.2 Simple mission tutorial part 1](#Simple_mission_tutorial_part_1)
-    - [2.1.3 Simple mission tutorial part 2](#Simple_mission_tutorial_part_2)
-    - [2.1.4 Simple mission tutorial part 3](#Simple_mission_tutorial_part_3)
-    - [2.1.5 Simple mission tutorial part 4](#Simple_mission_tutorial_part_4)
-    - [2.1.6 Simple mission tutorial part 5](#Simple_mission_tutorial_part_5)
-    - [2.1.7 Simple mission tutorial part 6](#Simple_mission_tutorial_part_6)
-    - [2.1.8 Simple mission tutorial part 7](#Simple_mission_tutorial_part_7)
-    - [2.1.9 Simple mission tutorial part 8](#Simple_mission_tutorial_part_8)
-    - [2.1.10 Simple mission tutorial part 9](#Simple_mission_tutorial_part_9)
-  + [2.2 Spanish Language Videos](#Spanish_Language_Videos)
-  + [2.3 Quick and Dirty Demos](#Quick_and_Dirty_Demos)
+* [1 Editor Modules](#editor-modules)
+  + [1.1 Core](#core)
+  + [1.2 Civilian](#civilian)
+  + [1.3 Military](#military)
+  + [1.4 Player](#player)
+* [2 Tutorials & Videos](#tutorials-26-videos)
+  + [2.1 Videos](#videos)
+    - [2.1.1 Older Videos](#older-videos)
+    - [2.1.2 Simple mission tutorial part 1](#simple-mission-tutorial-part-1)
+    - [2.1.3 Simple mission tutorial part 2](#simple-mission-tutorial-part-2)
+    - [2.1.4 Simple mission tutorial part 3](#simple-mission-tutorial-part-3)
+    - [2.1.5 Simple mission tutorial part 4](#simple-mission-tutorial-part-4)
+    - [2.1.6 Simple mission tutorial part 5](#simple-mission-tutorial-part-5)
+    - [2.1.7 Simple mission tutorial part 6](#simple-mission-tutorial-part-6)
+    - [2.1.8 Simple mission tutorial part 7](#simple-mission-tutorial-part-7)
+    - [2.1.9 Simple mission tutorial part 8](#simple-mission-tutorial-part-8)
+    - [2.1.10 Simple mission tutorial part 9](#simple-mission-tutorial-part-9)
+  + [2.2 Spanish Language Videos](#spanish-language-videos)
+  + [2.3 Quick and Dirty Demos](#quick-and-dirty-demos)
 
 # Editor Modules
 
@@ -64,7 +60,7 @@ A quick overview of the editor modules. See the rest of the wiki for more detail
 
 ## Videos
 
-:   [![Onebit note.png](assets/Onebit_note.png)](File:Onebit_note.png) **Note:** Due to the changing nature of ALiVE during the development process, videos of the modules shown may not be up to date but the underlying principles remain the same.
+:   [![Onebit note.png](assets_Onebit_note.png)](File:Onebit_note.png) **Note:** Due to the changing nature of ALiVE during the development process, videos of the modules shown may not be up to date but the underlying principles remain the same.
 
 ### Older Videos
 

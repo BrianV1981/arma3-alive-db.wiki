@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 | Part of: | |
 | --- | --- |
 | |  |  | | --- | --- | |  | **[ALiVE Military](ALiVE_Military "ALiVE Military")** | | |
@@ -10,14 +6,14 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 
 ## Contents
 
-* [1 How It Works](#How_It_Works)
-  + [1.1 Armed Insurgent Cells](#Armed_Insurgent_Cells)
-  + [1.2 Civilian Insurgents](#Civilian_Insurgents)
-* [2 Setting up ALiVE Asymmetric Warfare Environment](#Setting_up_ALiVE_Asymmetric_Warfare_Environment)
-  + [2.1 Additional Module Effects](#Additional_Module_Effects)
-* [3 Hints for Security Forces](#Hints_for_Security_Forces)
-* [4 Editor Notes](#Editor_Notes)
-* [5 Dev Notes](#Dev_Notes)
+* [1 How It Works](#how-it-works)
+  + [1.1 Armed Insurgent Cells](#armed-insurgent-cells)
+  + [1.2 Civilian Insurgents](#civilian-insurgents)
+* [2 Setting up ALiVE Asymmetric Warfare Environment](#setting-up-alive-asymmetric-warfare-environment)
+  + [2.1 Additional Module Effects](#additional-module-effects)
+* [3 Hints for Security Forces](#hints-for-security-forces)
+* [4 Editor Notes](#editor-notes)
+* [5 Dev Notes](#dev-notes)
 
 ## How It Works
 
@@ -63,13 +59,13 @@ As the armed insurgent cells complete objectives, the security situation will de
 
 Module Schematic
 
-Setting up ALiVE to run in Asymmetric mode is done in the same way as conventional ops and as with all ALiVE scenarios it is designed to be modular and flexible. As a minimum the mission will need [ALiVE (Required)](ALiVE_(Required) "ALiVE (Required)"), the [Virtual AI System](Virtual_AI_System "Virtual AI System") and a [Military AI Commander](Military_AI_Commander "Military AI Commander") set to Asymmetric synced to a [Military Placement Module](Military_Placement_(Civilian_Objectives) "Military Placement (Civilian Objectives)") (Mil or Civ), ideally within a set TAOR. To enhance immersion, it is recommended to sync both [Military IED](IED "IED") and [Military CQB](CQB "CQB") to the AI Commander module. For the full experience, add both [ALiVE Civilian](ALiVE_Civilian "ALiVE Civilian") modules - civilians will be used (and abused) by insurgents for various nefarious tasks. The full module requirements are in the table below.
+Setting up ALiVE to run in Asymmetric mode is done in the same way as conventional ops and as with all ALiVE scenarios it is designed to be modular and flexible. As a minimum the mission will need [ALiVE (Required)](ALiVE__Required) "ALiVE (Required)"), the [Virtual AI System](Virtual_AI_System "Virtual AI System") and a [Military AI Commander](Military_AI_Commander "Military AI Commander") set to Asymmetric synced to a [Military Placement Module](Military_Placement__Civilian_Objectives) "Military Placement (Civilian Objectives)") (Mil or Civ), ideally within a set TAOR. To enhance immersion, it is recommended to sync both [Military IED](IED "IED") and [Military CQB](CQB "CQB") to the AI Commander module. For the full experience, add both [ALiVE Civilian](ALiVE_Civilian "ALiVE Civilian") modules - civilians will be used (and abused) by insurgents for various nefarious tasks. The full module requirements are in the table below.
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Required | |  |  | | --- | --- | |  | **[ALiVE (Required)](ALiVE_(Required) "ALiVE (Required)")** | | |  |  | | --- | --- | |  | **[Virtual AI System](Virtual_AI_System "Virtual AI System")** | | |  |  | | --- | --- | |  | **[Military AI Commander](Military_AI_Commander "Military AI Commander")** | | |  |  | | --- | --- | |  | **[Military Placement (Civ Obj)](Military_Placement_(Civilian_Objectives) "Military Placement (Civilian Objectives)")** | |
+| Required | |  |  | | --- | --- | |  | **[ALiVE (Required)](ALiVE__Required) "ALiVE (Required)")** | | |  |  | | --- | --- | |  | **[Virtual AI System](Virtual_AI_System "Virtual AI System")** | | |  |  | | --- | --- | |  | **[Military AI Commander](Military_AI_Commander "Military AI Commander")** | | |  |  | | --- | --- | |  | **[Military Placement (Civ Obj)](Military_Placement__Civilian_Objectives) "Military Placement (Civilian Objectives)")** | |
 | Synced |  |  | (Asymmetric) | (Or Military Objectives) |
-| Recommended | |  |  | | --- | --- | |  | **[Military CQB](CQB "CQB")** | | |  |  | | --- | --- | |  | **[Military IED](IED "IED")** | | |  |  | | --- | --- | |  | **[Civilian Population](Civilian_Placement "Civilian Placement")** | | |  |  | | --- | --- | |  | **[C2ISTAR](Command_&_Control "Command & Control")** | |
+| Recommended | |  |  | | --- | --- | |  | **[Military CQB](CQB "CQB")** | | |  |  | | --- | --- | |  | **[Military IED](IED "IED")** | | |  |  | | --- | --- | |  | **[Civilian Population](Civilian_Placement "Civilian Placement")** | | |  |  | | --- | --- | |  | **[C2ISTAR](Command___Control "Command & Control")** | |
 | Synced |  |  | (Both Civ Modules) |  |
 
 ### Additional Module Effects
@@ -78,11 +74,11 @@ Some more details of the different effect modules can have when used alongside a
 
 | Module | Synced | Impact |
 | --- | --- | --- |
-| |  |  | | --- | --- | |  | **[Military Placement (Civ Obj)](Military_Placement_(Civilian_Objectives) "Military Placement (Civilian Objectives)")** | |  | Just the same as a conventional Military AI Commander, the Asymmetric Commander requires objectives and some initial forces placed to start and can be constrained by the use of [TAOR](TAOR "TAOR") and Blacklists in the same way. Either [Military Placement (Military Objectives)](Military_Placement_(Military_Objectives) "Military Placement (Military Objectives)") or [Military Placement (Civilian Objectives)](Military_Placement_(Civilian_Objectives) "Military Placement (Civilian Objectives)") may be used (using both is recommended). Civilian Objectives are required to provide targets for Civilian Saboteurs. |
+| |  |  | | --- | --- | |  | **[Military Placement (Civ Obj)](Military_Placement__Civilian_Objectives) "Military Placement (Civilian Objectives)")** | |  | Just the same as a conventional Military AI Commander, the Asymmetric Commander requires objectives and some initial forces placed to start and can be constrained by the use of [TAOR](TAOR "TAOR") and Blacklists in the same way. Either [Military Placement (Military Objectives)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)") or [Military Placement (Civilian Objectives)](Military_Placement__Civilian_Objectives) "Military Placement (Civilian Objectives)") may be used (using both is recommended). Civilian Objectives are required to provide targets for Civilian Saboteurs. |
 | |  |  | | --- | --- | |  | **[Military CQB](CQB "CQB")** | |  | Syncing Military CQB module to the AI Commander in Asymmetric mode will change the behaviour of the CQB module. Existing CQB locations will be cached and only activated once that objective has been captured by insurgents. Additionally, the integrated Threat Risk And Control Enhancement (TRACE) system can be used to help Players assess likely locations where insurgents may operate and track areas that have already been checked. CQB faction should be the same as the Mil Placement and AI Commander faction. |
 | |  |  | | --- | --- | |  | **[Military IED](IED "IED")** | |  | The [Military IED Threat](IED "IED") module is used by Asymmetric Warfare to generate IEDs when synced to the AI Commander in Asymmetric mode. Alternatively, you can place an unsynced IED module to have a completely random IED threat, however destroying these random IEDs won't have any impact on hostility levels. They may also confuse the intelligence picture because they could appear in places where there are no insurgents operating! |
 | |  |  | | --- | --- | |  | **[Civilian Population](Civilian_Placement "Civilian Placement")** | |  | Asymmetric commanders will use (and abuse) the ambient [Civilian Population](ALiVE_Civilian "ALiVE Civilian"). Both the Civ Pop and Civ Placement modules should be placed but not synced to anything. Civilian roles will assign appropriate specialist roles to certain civilians such as priests and politicians (Western) or muezzins and town elders (Eastern). You can also set the starting level of hostility here (hostile civilians are more likely to join the insurgency). |
-| |  |  | | --- | --- | |  | **[C2ISTAR](Command_&_Control "Command & Control")** | |  | [C2ISTAR](Command_&_Control "Command & Control") can be used alongside an Asymmetric AI Commander. Unlike TRACE, which is a risk assessment and planning tool, C2ISTAR will provide actual intelligence of insurgency locations and activity. |
+| |  |  | | --- | --- | |  | **[C2ISTAR](Command___Control "Command & Control")** | |  | [C2ISTAR](Command___Control "Command & Control") can be used alongside an Asymmetric AI Commander. Unlike TRACE, which is a risk assessment and planning tool, C2ISTAR will provide actual intelligence of insurgency locations and activity. |
 
 ## Hints for Security Forces
 
@@ -102,7 +98,7 @@ Counter Insurgency is challenging and requires a different approach to regular o
 
 Mission persistence works with Asymmetric AI Commanders. Ensure the [Database](ALiVE_Data "ALiVE Data") module is placed and Persistence is turned On in all appropriate modules. Roadblocks, IED factories, weapon depots, recruitment HQs and any activated CQB or IED sectors will be restored.
 
-The [Military CQB](CQB "CQB") TRACE system is a risk assessment, planning and tracking tool. It does not provide accurate intelligence of insurgency activity. Use the [Military Intelligence Module](Command_&_Control "Command & Control") for Sectors Display to give an indication of where insurgents are currently operating. Some players may find this intelligence too powerful and prefer to do the analysis themselves.
+The [Military CQB](CQB "CQB") TRACE system is a risk assessment, planning and tracking tool. It does not provide accurate intelligence of insurgency activity. Use the [Military Intelligence Module](Command___Control "Command & Control") for Sectors Display to give an indication of where insurgents are currently operating. Some players may find this intelligence too powerful and prefer to do the analysis themselves.
 
 [Military Logistics](Military_Logistics "Military Logistics") will not work with Asymmetric AI Commander. Insurgents recruit from within the civilian population and do not have a conventional military logistics infrastructure. To slow down the rate at which insurgency spreads, increase the population threshold before recruitment centres are established in the Military AI Commander module.
 

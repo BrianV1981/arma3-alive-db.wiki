@@ -1,18 +1,14 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Contents
 
-* [1 Map Indexing Step by Step Instructions](#Map_Indexing_Step_by_Step_Instructions)
-  + [1.1 Preparation](#Preparation)
-  + [1.2 Index the Map!](#Index_the_Map.21)
-  + [1.3 Test your Index](#Test_your_Index)
-  + [1.4 Post on the ALiVE Forum](#Post_on_the_ALiVE_Forum)
-* [2 What is Static Object Data?](#What_is_Static_Object_Data.3F)
-  + [2.1 What are the categories and what do they mean?](#What_are_the_categories_and_what_do_they_mean.3F)
-  + [2.2 Staticdata.sqf category translation](#Staticdata.sqf_category_translation)
-  + [2.3 Example Static Data](#Example_Static_Data)
+* [1 Map Indexing Step by Step Instructions](#map-indexing-step-by-step-instructions)
+  + [1.1 Preparation](#preparation)
+  + [1.2 Index the Map!](#index-the-map21)
+  + [1.3 Test your Index](#test-your-index)
+  + [1.4 Post on the ALiVE Forum](#post-on-the-alive-forum)
+* [2 What is Static Object Data?](#what-is-static-object-data3f)
+  + [2.1 What are the categories and what do they mean?](#what-are-the-categories-and-what-do-they-mean3f)
+  + [2.2 Staticdata.sqf category translation](#staticdatasqf-category-translation)
+  + [2.3 Example Static Data](#example-static-data)
 
 # Map Indexing Step by Step Instructions
 
@@ -90,7 +86,7 @@ Using the Indexing Object Viewer, you should select all the categories that appl
 
 A count of the number of objects to be categorised as at the bottom of the screen alongside the ArmA3 model name for reference. The model name gives a useful indication of the type of object you are looking at.
 
-[![Objectview.png](assets/640px-Objectview.png)](File:Objectview.png)
+[![Objectview.png](assets_640px-Objectview.png)](File:Objectview.png)
 
 * Blacklist - objects that have no relevance and will be removed from the index (e.g. clutter, carts, boxes, pipes, wood blocks etc)
 

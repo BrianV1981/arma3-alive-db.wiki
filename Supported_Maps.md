@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 If a map is not indexed, you can still use Custom Objectives, CQB and some of the Support Modules. You can also place units manually and sync them to the Virtual AI system. Placement modules will not work.
 
 The best source of accurate information is of course the map indexes themselves in the [ALiVE Static Data folder](https://github.com/ALiVEOS/ALiVE.OS/tree/master/addons/main/static)

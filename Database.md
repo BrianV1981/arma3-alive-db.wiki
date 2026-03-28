@@ -1,16 +1,12 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 |  |  |
 | --- | --- |
-| [Icon sys data.png](File:Icon_sys_data.png) | **[ALiVE Data](ALiVE_Data "ALiVE Data")** |
+| [Icon sys data.png](File_Icon_sys_data.png) | **[ALiVE Data](ALiVE_Data "ALiVE Data")** |
 
 The ALIVE Data module enables mission data and player stats to be recorded on the War Room at www.alivemod.com. ALiVE will automatically send data to the database as events occur in game. This includes player kills, deaths, use of vehicles, injuries, contacts with enemy units, heals, completion of objectives and much more. The powerful After Action Review feature allows players to playback events from the mission as they happened.
 
 ## How It Works
 
-[![Sys data.png](assets/600px-Sys_data.png)](File:Sys_data.png)
+[![Sys data.png](assets_600px-Sys_data.png)](File:Sys_data.png)
 
 The data module will automatically record game statistics as they happen. Player stats and mission events are also recorded to help groups and players track and review their performance. Parameters in this module can be set to disable statistics, After Action Reviews and/or performance data.
 

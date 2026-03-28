@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ```
 2016/03/30,  9:57:17 
 2016/03/30,  9:57:17            +MMMMMMMMMMMMMMM

@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ### Gameplay
 
 ALiVE is a dynamic campaign mission framework. The editor placed modules are designed to be intuitive but highly flexible, empowering mission makers to create a huge range of different scenarios by simply placing a few modules and markers. The AI Commanders have an overall mission and a prioritised list of objectives that they work through autonomously. Players can choose to tag along with the AI and join the fight, tackle their own objectives or just sit back and watch it all unfold.

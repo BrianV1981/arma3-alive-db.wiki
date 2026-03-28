@@ -1,23 +1,19 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 Because of the speed that custom mods get updated it can be difficult to keep up with which factions are working fully with ALiVE. If in doubt, place the ALiVE Orbat Tool module, go into game and load the faction. The Faction menu will indicate which groups are compatible with ALiVE.
 
 ## Contents
 
-* [1 Arma 3 Factions](#Arma_3_Factions)
-* [2 Iron Front Factions](#Iron_Front_Factions)
-* [3 NLD OPFOR](#NLD_OPFOR)
-* [4 RHS Escalation](#RHS_Escalation)
-* [5 AGRESSORS v1.5 - Made for ALiVE](#AGRESSORS_v1.5_-_Made_for_ALiVE)
-* [6 suddens East vs West](#suddens_East_vs_West)
-* [7 The Eridanus Insurection](#The_Eridanus_Insurection)
-* [8 CUP - Community Upgrade Project](#CUP_-_Community_Upgrade_Project)
-* [9 Community Unit Mod Factions](#Community_Unit_Mod_Factions)
-* [10 Editor Notes](#Editor_Notes)
-* [11 autigergrad's Orbatron Factions](#autigergrad.27s_Orbatron_Factions)
-* [12 jarrad96's Orbatron Factions](#jarrad96.27s_Orbatron_Factions)
+* [1 Arma 3 Factions](#arma-3-factions)
+* [2 Iron Front Factions](#iron-front-factions)
+* [3 NLD OPFOR](#nld-opfor)
+* [4 RHS Escalation](#rhs-escalation)
+* [5 AGRESSORS v1.5 - Made for ALiVE](#agressors-v15---made-for-alive)
+* [6 suddens East vs West](#suddens-east-vs-west)
+* [7 The Eridanus Insurection](#the-eridanus-insurection)
+* [8 CUP - Community Upgrade Project](#cup---community-upgrade-project)
+* [9 Community Unit Mod Factions](#community-unit-mod-factions)
+* [10 Editor Notes](#editor-notes)
+* [11 autigergrad's Orbatron Factions](#autigergrad27s-orbatron-factions)
+* [12 jarrad96's Orbatron Factions](#jarrad9627s-orbatron-factions)
 
 ## Arma 3 Factions
 
@@ -92,7 +88,7 @@ Civilian
 
 ## NLD OPFOR
 
-[![NLDOPFOR.png](assets/300px-NLDOPFOR.png)](File:NLDOPFOR.png)
+[![NLDOPFOR.png](assets_300px-NLDOPFOR.png)](File:NLDOPFOR.png)
 
 * [NLS Units: OPFOR](https://forums.bistudio.com/topic/187821-nld-units-opfor/?p=2998499)
 
@@ -103,7 +99,7 @@ Civilian
 
 ## RHS Escalation
 
-[![Rhslogo.png](assets/300px-Rhslogo.png)](File:Rhslogo.png)
+[![Rhslogo.png](assets_300px-Rhslogo.png)](File:Rhslogo.png)
 
 * [RHS Escalation](http://rhsmods.org/)
 
@@ -131,7 +127,7 @@ SAF
 
 ## AGRESSORS v1.5 - Made for ALiVE
 
-[![Aggressors.png](assets/Aggressors.png)](File:Aggressors.png)
+[![Aggressors.png](assets_Aggressors.png)](File:Aggressors.png)
 
 * [AGRESSORS](http://forums.bistudio.com/showthread.php?172069-Arma3-AGGRESSORS)
 * Eastern European Rebels Faction: caf_ag_eeur_r
@@ -142,7 +138,7 @@ SAF
 
 ## suddens East vs West
 
-[![Evw.jpg](assets/Evw.jpg)](File:Evw.jpg)
+[![Evw.jpg](assets_Evw.jpg)](File:Evw.jpg)
 
 * [East vs West](http://forums.bistudio.com/showthread.php?174119-East-vs-West-(OFP-inspired-mod))
 * NATO: SUD_NATO
@@ -150,7 +146,7 @@ SAF
 
 ## The Eridanus Insurection
 
-[![TEI.png](assets/TEI.png)](File:TEI.png)
+[![TEI.png](assets_TEI.png)](File:TEI.png)
 
 * [The Eridanus Insurection](http://forums.bistudio.com/showthread.php?177321-The-Eridanus-Insurrection-An-Arma-3-Total-Modication)
 * Insurrectionists: TEI_Ins

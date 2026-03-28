@@ -1,14 +1,10 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 |  |  |
 | --- | --- |
-| [Icon sys rwg.png](File:Icon_sys_rwg.png) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
+| [Icon sys rwg.png](File_Icon_sys_rwg.png) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
 
 # How It Works
 
-ALiVE Player Logistics is a simple lift and shift system that allows player to move and place objects, load crates into cargo and tow vehicles. All objects and player vehicles are fully persisted in the ALiVE database when the Database Module is placed. It is distinct from the Commander's Logistics in [Command & Control](Command_&_Control "Command & Control"), which is an interface for player commanders to access the [Military Logistics](Military_Logistics "Military Logistics") supply chain.
+ALiVE Player Logistics is a simple lift and shift system that allows player to move and place objects, load crates into cargo and tow vehicles. All objects and player vehicles are fully persisted in the ALiVE database when the Database Module is placed. It is distinct from the Commander's Logistics in [Command & Control](Command___Control "Command & Control"), which is an interface for player commanders to access the [Military Logistics](Military_Logistics "Military Logistics") supply chain.
 
 *Usage:* Logistics Support is **ON by default**. Use the ALiVE Player Options menu to Activate Logistics Actions, then simply walk up to an object and you will get a context sensitive Player Action to move or tow the object. Selecting 'Load' on a vehicle will automatically load up any objects within a 2m radius.
 

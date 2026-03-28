@@ -1,12 +1,8 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 # Core Modules
 
 These modules are required for an ALiVE mission.
 
-* **[ALIVE (Required)](ALiVE_(Required) "ALiVE (Required)")** This module must be placed in the mission editor to ensure ALiVE initialises properly. Also includes the Map Marker system, Garbage Collector and Single Player Save options.
+* **[ALIVE (Required)](ALiVE__Required) "ALiVE (Required)")** This module must be placed in the mission editor to ensure ALiVE initialises properly. Also includes the Map Marker system, Garbage Collector and Single Player Save options.
 
 * **[Virtual AI System](Virtual_AI_System "Virtual AI System")** One of the most important modules in ALiVE, which enables the virtual battlefield.
 

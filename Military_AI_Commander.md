@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 Custom Objectives used to occupy a front line (Thanks to *Oktyabr* for this pic)
 
 | Part of: | |
@@ -9,16 +5,16 @@ Custom Objectives used to occupy a front line (Thanks to *Oktyabr* for this pic)
 | |  |  | | --- | --- | |  | **[ALiVE Military](ALiVE_Military "ALiVE Military")** | | |
 | Requirements: | Synced |
 | |  |  | | --- | --- | |  | **[Virtual AI System](Virtual_AI_System "Virtual AI System")** | |  |
-| |  |  | | --- | --- | |  | **[Military Placement (Mil Obj)](Military_Placement_(Military_Objectives) "Military Placement (Military Objectives)")** | |  |
+| |  |  | | --- | --- | |  | **[Military Placement (Mil Obj)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)")** | |  |
 | Optional: | Synced |
 | |  |  | | --- | --- | |  | **[Military Logistics](Military_Logistics "Military Logistics")** | |  |
 
 ## Contents
 
-* [1 How It Works](#How_It_Works)
-* [2 Usage](#Usage)
-* [3 Editor Notes](#Editor_Notes)
-* [4 Dev Notes](#Dev_Notes)
+* [1 How It Works](#how-it-works)
+* [2 Usage](#usage)
+* [3 Editor Notes](#editor-notes)
+* [4 Dev Notes](#dev-notes)
 
 ## How It Works
 
@@ -75,7 +71,7 @@ The AI Commander can be stopped and started by syncing a trigger to the module. 
 
 **Custom Objectives**
 
-Additional objectives can be placed using the [Military Placement (Custom Objectives)](Military_Placement_(Custom_Objectives) "Military Placement (Custom Objectives)") module synced to an AI Commander. Additionally, advanced editors can place a location gamelogic of any type on the map and sync it to the Commander module(s). Optionally put in init field of the gamelogic:
+Additional objectives can be placed using the [Military Placement (Custom Objectives)](Military_Placement__Custom_Objectives) "Military Placement (Custom Objectives)") module synced to an AI Commander. Additionally, advanced editors can place a location gamelogic of any type on the map and sync it to the Commander module(s). Optionally put in init field of the gamelogic:
 
 ```
 this setvariable ["size",150]; this setvariable ["priority", 500];

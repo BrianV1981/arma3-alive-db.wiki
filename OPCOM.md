@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 Custom Objectives used to occupy a front line (Thanks to *Oktyabr* for this pic)
 
 | Part of: | |
@@ -15,10 +11,10 @@ Custom Objectives used to occupy a front line (Thanks to *Oktyabr* for this pic)
 
 ## Contents
 
-* [1 How OPCOM Works](#How_OPCOM_Works)
-* [2 Usage](#Usage)
-* [3 Editor Notes](#Editor_Notes)
-* [4 Dev Notes](#Dev_Notes)
+* [1 How OPCOM Works](#how-opcom-works)
+* [2 Usage](#usage)
+* [3 Editor Notes](#editor-notes)
+* [4 Dev Notes](#dev-notes)
 
 ## How OPCOM Works
 

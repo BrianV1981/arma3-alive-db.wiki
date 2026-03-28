@@ -1,10 +1,6 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 |  |  |
 | --- | --- |
-| [Icon sys data.png](File:Icon_sys_data.png) | **[ALiVE Data](ALiVE_Data "ALiVE Data")** |
+| [Icon sys data.png](File_Icon_sys_data.png) | **[ALiVE Data](ALiVE_Data "ALiVE Data")** |
 
 The War Room is designed with dedicated servers in mind. However, you can set up a local dedicated server using *arma3server.exe* in your ArmA3 root folder. The BI Community Wiki has full details and there are great tools made by the community such as ArmA3Sync and TADST to make it easier. You need to run the exact same mod line as your client but include @aliveserver. Then you can join it from your server browser in game. Add the details to your War Room setup page, following the instructions carefully. Be sure to check the IP address every time you start the server, in case it has changed.
 

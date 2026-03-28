@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 | Part of: | |
 | --- | --- |
 | |  |  | | --- | --- | |  | **[ALiVE Civilian](ALiVE_Civilian "ALiVE Civilian")** | | |

@@ -1,13 +1,9 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Contents
 
-* [1 Structure](#Structure)
-  + [1.1 CfgFactionClasses](#CfgFactionClasses)
-  + [1.2 CfgGroups](#CfgGroups)
-* [2 Config Sample](#Config_Sample)
+* [1 Structure](#structure)
+  + [1.1 CfgFactionClasses](#cfgfactionclasses)
+  + [1.2 CfgGroups](#cfggroups)
+* [2 Config Sample](#config-sample)
 
 ## Structure
 
@@ -42,7 +38,7 @@ Now lets look at the group definitions for BLU_F faction in CfgGroups
     - Support
     - Air`
 
-:   [![Onebit note.png](assets/Onebit_note.png)](File:Onebit_note.png) **Note:**  Do not make custom CfgGroups categories. Only use Armored, Infantry, Mechanized, Motorized, SpecOps, Support (note the US spelling). Use Group Names for your customisation and so your unique mod shows up in the editor list. Changing category names will likely cause problems for ALiVE and other mods that rely on them.
+:   [![Onebit note.png](assets_Onebit_note.png)](File:Onebit_note.png) **Note:**  Do not make custom CfgGroups categories. Only use Armored, Infantry, Mechanized, Motorized, SpecOps, Support (note the US spelling). Use Group Names for your customisation and so your unique mod shows up in the editor list. Changing category names will likely cause problems for ALiVE and other mods that rely on them.
 
 ## Config Sample
 

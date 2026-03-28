@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 * The list on the left displays existing factions loaded at game start and any new custom factions created during the current mission session. Select a faction to start editing it.
 * Change the name to create an inherited copy (you may need to Import Units from Config in the Unit Editor first). All units and groups will be updated to the new faction name automatically. The original faction is still in the game and will show up again when you restart the mission.
 * Click New to create a new, empty faction with no units and groups.
@@ -22,7 +18,7 @@ Editing an existing addon: select the faction and change the side/flag but leave
 
 Generate Config: this will generate the config code for the entire faction, including any changes to unit loadouts and group configs. A complete faction config is required if you want to pack the config into a pbo to make an override addon.
 
-:   [![Onebit note.png](assets/Onebit_note.png)](File:Onebit_note.png) **Note:**  If you accidentally delete or change an existing faction don’t panic. Simply restart the mission and the config will be reloaded from the pbo.
+:   [![Onebit note.png](assets_Onebit_note.png)](File:Onebit_note.png) **Note:**  If you accidentally delete or change an existing faction don’t panic. Simply restart the mission and the config will be reloaded from the pbo.
 
 Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Faction_Editor&oldid=2523](Faction_Editor)’
 

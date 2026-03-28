@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 * Select a faction to work on using the Faction Selection drop down
 * The list on the left displays units currently loaded from the selected faction and any new units created.
 * Import Units from Config loads all units from the currently selected faction.

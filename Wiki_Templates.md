@@ -1,5 +1,3 @@
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Basic information
 
 |  |  |
@@ -11,7 +9,7 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 | Page content language | British English (en-gb) |
 | Indexing by robots | Allowed |
 | Number of views | 18,452 |
-| [Number of redirects to this page](Special_WhatLinksHere/Wiki_Templates "Special:WhatLinksHere/Wiki Templates") | 0 |
+| [Number of redirects to this page](Special_WhatLinksHere_Wiki_Templates "Special:WhatLinksHere/Wiki Templates") | 0 |
 | Counted as a content page | Yes |
 
 ## Page protection
@@ -25,9 +23,9 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 
 |  |  |
 | --- | --- |
-| Page creator | [Gunny](User_Gunny "User:Gunny") ([Talk](User_talk_Gunny "User talk:Gunny (page does not exist)") | [contribs](Special_Contributions/Gunny "Special:Contributions/Gunny")) |
+| Page creator | [Gunny](User_Gunny "User:Gunny") ([Talk](User_talk_Gunny "User talk:Gunny (page does not exist)") | [contribs](Special_Contributions_Gunny "Special:Contributions/Gunny")) |
 | Date of page creation | [09:34, 27 January 2014](Wiki_Templates "Wiki Templates") |
-| Latest editor | [Friznit](User_Friznit "User:Friznit (page does not exist)") ([Talk](User_talk_Friznit "User talk:Friznit (page does not exist)") | [contribs](Special_Contributions/Friznit "Special:Contributions/Friznit")) |
+| Latest editor | [Friznit](User_Friznit "User:Friznit (page does not exist)") ([Talk](User_talk_Friznit "User talk:Friznit (page does not exist)") | [contribs](Special_Contributions_Friznit "Special:Contributions/Friznit")) |
 | Date of latest edit | [13:16, 18 September 2015](Wiki_Templates "Wiki Templates") |
 | Total number of edits | 10 |
 | Total number of distinct authors | 2 |

@@ -1,14 +1,10 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 | Part of: | |
 | --- | --- |
-| |  |  | | --- | --- | | [Icon sys AISkill.png](File:Icon_sys_AISkill.png) | **[ALiVE Civilian](ALiVE_Civilian "ALiVE Civilian")** | | |
+| |  |  | | --- | --- | | [Icon sys AISkill.png](File_Icon_sys_AISkill.png) | **[ALiVE Civilian](ALiVE_Civilian "ALiVE Civilian")** | | |
 
 ## How It Works
 
-[![Civilian Population Module](assets/Alive_Civilian_Population_module.png)](File:Alive_Civilian_Population_module.png)
+[![Civilian Population Module](assets_Alive_Civilian_Population_module.png)](File:Alive_Civilian_Population_module.png)
 
 Civilian Population Module
 

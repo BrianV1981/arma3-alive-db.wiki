@@ -1,14 +1,10 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 |  |  |
 | --- | --- |
-| [Icon nme SEP2.png](File:Icon_nme_SEP2.png) | **[ALiVE Ambience](ALiVE_Ambience "ALiVE Ambience")** |
+| [Icon nme SEP2.png](File_Icon_nme_SEP2.png) | **[ALiVE Ambience](ALiVE_Ambience "ALiVE Ambience")** |
 
-[![](assets/180px-Weather.PNG)](File:Weather.PNG)
+[![](assets_180px-Weather.PNG)](File:Weather.PNG)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:Weather.PNG "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:Weather.PNG "Enlarge")
 
 ALiVE Dynamic Weather Module
 

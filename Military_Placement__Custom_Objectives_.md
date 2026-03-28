@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 | Part of: | |
 | --- | --- |
 | |  |  | | --- | --- | |  | **[ALiVE Military](ALiVE_Military "ALiVE Military")** | | |
@@ -10,11 +6,11 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 
 ## Contents
 
-* [1 How It Works](#How_It_Works)
-  + [1.1 Usage](#Usage)
-  + [1.2 Parameters](#Parameters)
-* [2 Custom Compositions](#Custom_Compositions)
-* [3 Dev Notes](#Dev_Notes)
+* [1 How It Works](#how-it-works)
+  + [1.1 Usage](#usage)
+  + [1.2 Parameters](#parameters)
+* [2 Custom Compositions](#custom-compositions)
+* [3 Dev Notes](#dev-notes)
 
 ## How It Works
 
@@ -34,7 +30,7 @@ Place the Custom Military Objectives module in the editor and (optionally) sync 
 * ***Unit Counts*** (5 fields, integers): Select how many of each group type to spawn at the objective. Your options are Infantry, Motorized, Mechanized, Armour, and SpecOps. The faction used must support any group types you choose to include.
 * ***Readiness*** (integer): Determines how many groups of an occupying forces are patrolling around an objective or sitting idly inside. Note that a Military AI Commander may override the readiness level and send troops on missions and tasks.
 * ***Spawn Composition*** (text field for className): Spawn a custom ALiVE, BIS, or ZEC composition. The direction of the module determines the facing of the comp.
-* ***Create HQ*** (default yes, no): Set this objective as an HQ. This will also be used as the primary logistics hub for [Military Logistics](Military_Logistics "Military Logistics"). If you choose to create an HQ, it is recommended to set the Create HQ option in any other [Military Placement (Military Objectives)](Military_Placement_(Military_Objectives) "Military Placement (Military Objectives)") to No. The module will look for any HQ or military buildings within an area defined by the objective size parameter. If no buildings are found (including custom compositions) then no HQ will be created.
+* ***Create HQ*** (default yes, no): Set this objective as an HQ. This will also be used as the primary logistics hub for [Military Logistics](Military_Logistics "Military Logistics"). If you choose to create an HQ, it is recommended to set the Create HQ option in any other [Military Placement (Military Objectives)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)") to No. The module will look for any HQ or military buildings within an area defined by the objective size parameter. If no buildings are found (including custom compositions) then no HQ will be created.
 * ***Place Air Units*** (default yes, no): Place helicopters on helipads, planes on air strips?
 * ***Place Supplies*** (default yes, no): Place default A3 supply boxes throughout the objective area?
 * ***Place Ambient Vehicles*** (yes, default no): Place faction specific empty vehicles throughout the objective area? Note, use with caution. In some instances, the random placement will have... explosive results.
@@ -54,7 +50,7 @@ There are a large number of custom compositions built specifically for ALiVE to 
 
 <https://forums.bistudio.com/forums/topic/187954-alive-advanced-light-infantry-virtual-environment-10-ga/?page=62#comment-3211078>
 
-Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Military_Placement_(Custom_Objectives)&oldid=2495](Military_Placement_(Custom_Objectives))’
+Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Military_Placement_(Custom_Objectives)&oldid=2495](Military_Placement__Custom_Objectives))’
 
 [Categories](Special_Categories "Special:Categories"):
 

@@ -1,25 +1,21 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 |  |  |
 | --- | --- |
-| [Icon sys rwg.png](File:Icon_sys_rwg.png) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
+| [Icon sys rwg.png](File_Icon_sys_rwg.png) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
 
 ## Contents
 
-* [1 How It Works](#How_It_Works)
-* [2 Module Configuration](#Module_Configuration)
-* [3 Advanced Vehicle Placement](#Advanced_Vehicle_Placement)
-* [4 Editor Notes](#Editor_Notes)
+* [1 How It Works](#how-it-works)
+* [2 Module Configuration](#module-configuration)
+* [3 Advanced Vehicle Placement](#advanced-vehicle-placement)
+* [4 Editor Notes](#editor-notes)
 
 ## How It Works
 
 Provides access to a number of Combat Support, Combat Service Support and Transport elements for the player, including Offensive Support from Artillery and Mortars, Close Air Support from Attack Helicopters or Fast Air, and Tactical Transport from Support Helicopters or Transport Aircraft. These units are controlled exclusively by the player and will not be used by OPCOM.
 
-[![](assets/200px-CombatSpt.PNG)](File:CombatSpt.PNG)
+[![](assets_200px-CombatSpt.PNG)](File:CombatSpt.PNG)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:CombatSpt.PNG "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:CombatSpt.PNG "Enlarge")
 
 Combat Support Module Placement
 

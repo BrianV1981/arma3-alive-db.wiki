@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ### Exporting the Code
 
 The Generate Config button is contextual on each screen.

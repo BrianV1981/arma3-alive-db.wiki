@@ -1,16 +1,12 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Contents
 
-* [1 Release Build 0.5.6](#Release_Build_0.5.6)
-  + [1.1 1401211 changelog](#1401211_changelog)
-  + [1.2 1401141 changelog](#1401141_changelog)
-  + [1.3 1401111 changelog](#1401111_changelog)
-  + [1.4 1401061 changelog](#1401061_changelog)
-  + [1.5 1312301 changelog](#1312301_changelog)
-  + [1.6 1312191 changelog](#1312191_changelog)
+* [1 Release Build 0.5.6](#release-build-056)
+  + [1.1 1401211 changelog](#1401211-changelog)
+  + [1.2 1401141 changelog](#1401141-changelog)
+  + [1.3 1401111 changelog](#1401111-changelog)
+  + [1.4 1401061 changelog](#1401061-changelog)
+  + [1.5 1312301 changelog](#1312301-changelog)
+  + [1.6 1312191 changelog](#1312191-changelog)
 
 ## Release Build 0.5.6
 

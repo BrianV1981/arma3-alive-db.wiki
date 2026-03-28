@@ -1,8 +1,4 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
-[![CCLicense.png](assets/CCLicense.png)](File:CCLicense.png) **This addon is released under Creative Commons Licence Attribution-NonCommercial-NoDerivs CC BY-NC-ND**
+[![CCLicense.png](assets_CCLicense.png)](File:CCLicense.png) **This addon is released under Creative Commons Licence Attribution-NonCommercial-NoDerivs CC BY-NC-ND**
 
 You may share this addon with others as long as you credit the original authors. You are NOT permitted to edit, tweak or change the addon in any way without explicit permission from the authors.
 

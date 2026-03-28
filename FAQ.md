@@ -1,28 +1,24 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Contents
 
-* [1 ALiVE in Editor](#ALiVE_in_Editor)
-  + [1.1 How exactly do TAOR & blacklist markers work?](#How_exactly_do_TAOR_.26_blacklist_markers_work.3F)
-  + [1.2 How do I prevent a spawned unit/group from being profiled?](#How_do_I_prevent_a_spawned_unit.2Fgroup_from_being_profiled.3F)
-  + [1.3 How do I set the CAS units to spawn at a certain height for things like the USS Nimitz?](#How_do_I_set_the_CAS_units_to_spawn_at_a_certain_height_for_things_like_the_USS_Nimitz.3F)
-  + [1.4 Is there a way to specify what type of enemy units spawn?](#Is_there_a_way_to_specify_what_type_of_enemy_units_spawn.3F)
-  + [1.5 What do the numbers mean (50|150) next to the placement modules in debug?](#What_do_the_numbers_mean_.2850.7C150.29_next_to_the_placement_modules_in_debug.3F)
-  + [1.6 How do I reset persistence?](#How_do_I_reset_persistence.3F)
-* [2 ALiVE in Game](#ALiVE_in_Game)
-  + [2.1 How do I bring up the ALiVE menu (Combat Support / Admin Actions / View Distance etc)?](#How_do_I_bring_up_the_ALiVE_menu_.28Combat_Support_.2F_Admin_Actions_.2F_View_Distance_etc.29.3F)
-  + [2.2 How do I change what item is required to access the Combat Support Interface?](#How_do_I_change_what_item_is_required_to_access_the_Combat_Support_Interface.3F)
-  + [2.3 Can I have CAS limited to players with a Laser Designator but still allow transports to be used by all?](#Can_I_have_CAS_limited_to_players_with_a_Laser_Designator_but_still_allow_transports_to_be_used_by_all.3F)
-  + [2.4 Can I save the progress without a dedicated server?](#Can_I_save_the_progress_without_a_dedicated_server.3F)
-* [3 ALiVE Modules](#ALiVE_Modules)
-  + [3.1 How do I get a community made faction to work with the ALiVE modules?](#How_do_I_get_a_community_made_faction_to_work_with_the_ALiVE_modules.3F)
-  + [3.2 How do I get a community made map to work with the ALiVE modules?](#How_do_I_get_a_community_made_map_to_work_with_the_ALiVE_modules.3F)
-  + [3.3 How do I define a custom objective for Military AI Commanders?](#How_do_I_define_a_custom_objective_for_Military_AI_Commanders.3F)
-* [4 ALiVE and Third Party Scripts](#ALiVE_and_Third_Party_Scripts)
-  + [4.1 R3F Logistics: can I persist objects moved with R3F Log?](#R3F_Logistics:_can_I_persist_objects_moved_with_R3F_Log.3F)
-  + [4.2 VCOM AI: How can I stop VCOM taking over my CAS Units?](#VCOM_AI:_How_can_I_stop_VCOM_taking_over_my_CAS_Units.3F)
+* [1 ALiVE in Editor](#alive-in-editor)
+  + [1.1 How exactly do TAOR & blacklist markers work?](#how-exactly-do-taor-26-blacklist-markers-work3f)
+  + [1.2 How do I prevent a spawned unit/group from being profiled?](#how-do-i-prevent-a-spawned-unit2fgroup-from-being-profiled3f)
+  + [1.3 How do I set the CAS units to spawn at a certain height for things like the USS Nimitz?](#how-do-i-set-the-cas-units-to-spawn-at-a-certain-height-for-things-like-the-uss-nimitz3f)
+  + [1.4 Is there a way to specify what type of enemy units spawn?](#is-there-a-way-to-specify-what-type-of-enemy-units-spawn3f)
+  + [1.5 What do the numbers mean (50|150) next to the placement modules in debug?](#what-do-the-numbers-mean-28507c15029-next-to-the-placement-modules-in-debug3f)
+  + [1.6 How do I reset persistence?](#how-do-i-reset-persistence3f)
+* [2 ALiVE in Game](#alive-in-game)
+  + [2.1 How do I bring up the ALiVE menu (Combat Support / Admin Actions / View Distance etc)?](#how-do-i-bring-up-the-alive-menu-28combat-support-2f-admin-actions-2f-view-distance-etc293f)
+  + [2.2 How do I change what item is required to access the Combat Support Interface?](#how-do-i-change-what-item-is-required-to-access-the-combat-support-interface3f)
+  + [2.3 Can I have CAS limited to players with a Laser Designator but still allow transports to be used by all?](#can-i-have-cas-limited-to-players-with-a-laser-designator-but-still-allow-transports-to-be-used-by-all3f)
+  + [2.4 Can I save the progress without a dedicated server?](#can-i-save-the-progress-without-a-dedicated-server3f)
+* [3 ALiVE Modules](#alive-modules)
+  + [3.1 How do I get a community made faction to work with the ALiVE modules?](#how-do-i-get-a-community-made-faction-to-work-with-the-alive-modules3f)
+  + [3.2 How do I get a community made map to work with the ALiVE modules?](#how-do-i-get-a-community-made-map-to-work-with-the-alive-modules3f)
+  + [3.3 How do I define a custom objective for Military AI Commanders?](#how-do-i-define-a-custom-objective-for-military-ai-commanders3f)
+* [4 ALiVE and Third Party Scripts](#alive-and-third-party-scripts)
+  + [4.1 R3F Logistics: can I persist objects moved with R3F Log?](#r3f-logistics-can-i-persist-objects-moved-with-r3f-log3f)
+  + [4.2 VCOM AI: How can I stop VCOM taking over my CAS Units?](#vcom-ai-how-can-i-stop-vcom-taking-over-my-cas-units3f)
 
 ## ALiVE in Editor
 
@@ -129,7 +125,7 @@ If the map is not on the list you can request it be looked at by a ALiVE dev on 
 
 ### How do I define a custom objective for Military AI Commanders?
 
-See the [Military Placement (Custom Objectives)](Military_Placement_(Custom_Objectives) "Military Placement (Custom Objectives)") module.
+See the [Military Placement (Custom Objectives)](Military_Placement__Custom_Objectives) "Military Placement (Custom Objectives)") module.
 
 Advanced Mission Editors can use the following script command to add Objectives: [_OPCOM,"addObjective",[_id, _pos, _size]] call ALiVE_fnc_OPCOM
 

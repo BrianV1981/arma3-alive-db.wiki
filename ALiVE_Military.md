@@ -1,16 +1,12 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 The Military modules are the heart of ALiVE and provide a simple yet highly flexible tool for creating almost any scenario. Military modules require the [Virtual AI](Virtual_AI_System "Virtual AI System") module to be present.
 
 ## Military Placement & Objectives
 
-* **[Military Placement (Military Objectives)](Military_Placement_(Military_Objectives) "Military Placement (Military Objectives)")** Places military groups and also defines military objectives for a [Military AI Commander](Military_AI_Commander "Military AI Commander").
+* **[Military Placement (Military Objectives)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)")** Places military groups and also defines military objectives for a [Military AI Commander](Military_AI_Commander "Military AI Commander").
 
-* **[Military Placement (Civilian Objectives)](Military_Placement_(Civilian_Objectives) "Military Placement (Civilian Objectives)")** Places military groups and also defines civilian infrastructure objectives a [Military AI Commander](Military_AI_Commander "Military AI Commander").
+* **[Military Placement (Civilian Objectives)](Military_Placement__Civilian_Objectives) "Military Placement (Civilian Objectives)")** Places military groups and also defines civilian infrastructure objectives a [Military AI Commander](Military_AI_Commander "Military AI Commander").
 
-* **[Military Placement (Custom Objectives)](Military_Placement_(Custom_Objectives) "Military Placement (Custom Objectives)")** Place a custom objective anywhere on the map, with an optional pre-configured composition model and occupying units.
+* **[Military Placement (Custom Objectives)](Military_Placement__Custom_Objectives) "Military Placement (Custom Objectives)")** Place a custom objective anywhere on the map, with an optional pre-configured composition model and occupying units.
 
 * **[Military Close Quarters Battle](CQB "CQB")** The Military CQB module populates towns and built up areas with AI garrisons & patrols. Alternatively, syncing this module to a [Military AI Commander](Military_AI_Commander "Military AI Commander") set to [Asymmetric](Insurgency "Insurgency") will garrison his installations.
 
@@ -22,7 +18,7 @@ The Military modules are the heart of ALiVE and provide a simple yet highly flex
 
 * **[Military Air Component Commander](Military_Air_Component_Commander "Military Air Component Commander")** MACC takes command of all air assets in theatre and issues Air Tasking Orders to available aircraft.
 
-* **[Military Logistics](Military_Logistics "Military Logistics")** The battlefield logistics system maintains the operational effectiveness of combat units. Military AI Commanders will utilize the logistics system to call for battle casualty replacements and resupply. Players can access the same system to request their own additional resources using [Player Combat Logistics](Command_&_Control "Command & Control") .
+* **[Military Logistics](Military_Logistics "Military Logistics")** The battlefield logistics system maintains the operational effectiveness of combat units. Military AI Commanders will utilize the logistics system to call for battle casualty replacements and resupply. Players can access the same system to request their own additional resources using [Player Combat Logistics](Command___Control "Command & Control") .
 
 * **Military AI Skill** Provides a feature to define AI Skill as per the BI Wiki. Note: this may conflict with other third party addons that affect AI Skill.
 

@@ -1,17 +1,13 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ALiVE excels when it comes to building large scale dynamic campaigns. Instead of a single, short, highly scripted linear mission, an ALiVE campaign consists of multiple missions played over several sessions with progress automatically tracked and saved to the War Room. This short demo is based on a popular campaign created for [VOLCBAT](http://www.volcbat.com) that ran for over six months on Reshmaan province. It covers campaign planning, the technical build and also an example of the Op Orders and Reports written by the participants as the campaign progressed. It assumes you already know the basics of mission editing.
 
 The process, in short, is deceptively simple: think up a vaguely credible scenario, plonk some ALiVE modules and press go. It takes about an hour to do the whole thing from scratch and uses no scripting other than what ALiVE provides out of the box.
 
 ## Contents
 
-* [1 Campaign Planning](#Campaign_Planning)
-* [2 Preparation](#Preparation)
-* [3 Orders](#Orders)
-* [4 Tweaking on the Fly](#Tweaking_on_the_Fly)
+* [1 Campaign Planning](#campaign-planning)
+* [2 Preparation](#preparation)
+* [3 Orders](#orders)
+* [4 Tweaking on the Fly](#tweaking-on-the-fly)
 
 # Campaign Planning
 
@@ -43,19 +39,19 @@ Atts:
 
 Next up, create a mission in the editor.
 
-* As a minimum you need to place one playable unit and a marker named *respawn_west* as well as the [ALiVE (Required)](ALiVE_(Required) "ALiVE (Required)") and [Virtual AI System](Virtual_AI_System "Virtual AI System") modules.
+* As a minimum you need to place one playable unit and a marker named *respawn_west* as well as the [ALiVE (Required)](ALiVE__Required) "ALiVE (Required)") and [Virtual AI System](Virtual_AI_System "Virtual AI System") modules.
 
-[![OpTH.jpg](assets/180px-OpTH.jpg)](File:OpTH.jpg)
+[![OpTH.jpg](assets_180px-OpTH.jpg)](File:OpTH.jpg)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:OpTH.jpg "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:OpTH.jpg "Enlarge")
 
-* Place down an [Military Placement (Military Objectives)](Military_Placement_(Military_Objectives) "Military Placement (Military Objectives)") and [Military Placement (Civilian Objectives)](Military_Placement_(Civilian_Objectives) "Military Placement (Civilian Objectives)") with debug on. Hit Preview and screenshot the results. This provides a useful reference of all the Objectives on the map. If there are any massive gaps in areas where players are likely to go, you can fill them in with one of the premade [Military Placement (Custom Objectives)](Military_Placement_(Custom_Objectives) "Military Placement (Custom Objectives)") like road blocks, field camps, heli FARPs either manually or using the Random Camps option.
+* Place down an [Military Placement (Military Objectives)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)") and [Military Placement (Civilian Objectives)](Military_Placement__Civilian_Objectives) "Military Placement (Civilian Objectives)") with debug on. Hit Preview and screenshot the results. This provides a useful reference of all the Objectives on the map. If there are any massive gaps in areas where players are likely to go, you can fill them in with one of the premade [Military Placement (Custom Objectives)](Military_Placement__Custom_Objectives) "Military Placement (Custom Objectives)") like road blocks, field camps, heli FARPs either manually or using the Random Camps option.
 
 * Define [TAOR](TAOR "TAOR") zones on the map for each faction group. In the video example, I've placed 3 very large rectangles covering East, Centre and West of the map (coloured Orange, Red and Brown for easy reference) and a fourth Blue rectangle covering the start base for BLUFOR.
 
 * Place additional Mil Placement, [Military AI Commander](Military_AI_Commander "Military AI Commander") and [Military Logistics](Military_Logistics "Military Logistics") modules, selecting the size/type/mission/supply level and TAOR/Blacklists as per the ORBAT you planned earlier for each faction. Run another debug preview and screenshot it - this provides a snapshot of the campaign start state and is helpful for writing Op Orders and INTSUMs.
 
-* Finally, place any supporting modules you want, such as [Command & Control](Command_&_Control "Command & Control"), [Combat Support](Combat_Support "Combat Support"), [Logistics Support](Logistics_Support "Logistics Support"), [Player Support](ALiVE_Player "ALiVE Player").
+* Finally, place any supporting modules you want, such as [Command & Control](Command___Control "Command & Control"), [Combat Support](Combat_Support "Combat Support"), [Logistics Support](Logistics_Support "Logistics Support"), [Player Support](ALiVE_Player "ALiVE Player").
 
 # Orders
 
@@ -69,7 +65,7 @@ Commander's Intent:  Dominate the AO. Maintain Patrol Bases at strategic locatio
 Mission: Patrol within boundaries to find enemy locations and determine strengths and dispositions
 ```
 
-* Each Mission consists of a number of patrol tasks for the player group, which you can add with the Task Manager from the [Command & Control](Command_&_Control "Command & Control") module.
+* Each Mission consists of a number of patrol tasks for the player group, which you can add with the Task Manager from the [Command & Control](Command___Control "Command & Control") module.
 
 ```
 1. Conduct clearance patrols within 1km of the Forward Operating Base
@@ -80,7 +76,7 @@ Mission: Patrol within boundaries to find enemy locations and determine strength
 
 * Tip: setting boundaries and a Limit of Exploitation is important for controlling the mission and preventing players going to areas that aren't ready yet. This is very useful if you want to limit the number of profiles being spawned in distant areas of the map to speed up load times. You can always the mission and add them when you return to the campaign at a later date.
 
-* As the campaign progresses you simply need to update Tasks occasionally to move things along. Encourage patrol leaders to add SITREPs, SPOTREPs and Patrol Reports with the [Command & Control](Command_&_Control "Command & Control") module so the next patrol leader can get an update on what's been happening.
+* As the campaign progresses you simply need to update Tasks occasionally to move things along. Encourage patrol leaders to add SITREPs, SPOTREPs and Patrol Reports with the [Command & Control](Command___Control "Command & Control") module so the next patrol leader can get an update on what's been happening.
 
 # Tweaking on the Fly
 

@@ -1,17 +1,13 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 | Part of: | |
 | --- | --- |
 | |  |  | | --- | --- | |  | **[ALiVE Systems](ALiVE_Systems "ALiVE Systems")** | | |
 
 ## Contents
 
-* [1 How It Works](#How_It_Works)
-  + [1.1 Usage](#Usage)
-  + [1.2 Parameters](#Parameters)
-* [2 Admin Actions](#Admin_Actions)
+* [1 How It Works](#how-it-works)
+  + [1.1 Usage](#usage)
+  + [1.2 Parameters](#parameters)
+* [2 Admin Actions](#admin-actions)
 
 ## How It Works
 
@@ -61,7 +57,7 @@ Admin Actions are available to Server Admins via the ALiVE Action Menu in game.
 
 * ***Toggle OPCOM Installations*** will show all existing Asymmetric installations such as IED factories and recruitment centres. Will also show objectives as CIV/MIL/STRATEGI
 
-Retrieved from ‘[http://alivemod.com/wiki/index.php?title=ALiVE_(Required)&oldid=2627](ALiVE_(Required))’
+Retrieved from ‘[http://alivemod.com/wiki/index.php?title=ALiVE_(Required)&oldid=2627](ALiVE__Required))’
 
 [Categories](Special_Categories "Special:Categories"):
 

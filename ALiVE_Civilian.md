@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 The Civilian modules create an ambient civilian population throughout the map. Civilians have their own pattern of life, going to work in the morning and returning home at night. They also have a relationship with military forces in the area which will change overtime depending on the number of civilians caught in the crossfire. Civilians can be a source of intelligence but they can also help fuel insurgencies.
 
 To create ambient civilians you need to place two types of modules.

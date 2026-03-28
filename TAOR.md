@@ -1,18 +1,14 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 |  |  |
 | --- | --- |
-| [Icon mil opcom.png](File:Icon_mil_opcom.png) | **[ALiVE Military](ALiVE_Military "ALiVE Military")** |
+| [Icon mil opcom.png](File_Icon_mil_opcom.png) | **[ALiVE Military](ALiVE_Military "ALiVE Military")** |
 
 ## Contents
 
-* [1 Tactical Areas of Responsibility](#Tactical_Areas_of_Responsibility)
-* [2 Place the Markers](#Place_the_Markers)
-* [3 Place the Modules](#Place_the_Modules)
-* [4 Check Objectives](#Check_Objectives)
-* [5 Synchronise Military AI Commander](#Synchronise_Military_AI_Commander)
+* [1 Tactical Areas of Responsibility](#tactical-areas-of-responsibility)
+* [2 Place the Markers](#place-the-markers)
+* [3 Place the Modules](#place-the-modules)
+* [4 Check Objectives](#check-objectives)
+* [5 Synchronise Military AI Commander](#synchronise-military-ai-commander)
 
 ## Tactical Areas of Responsibility
 
@@ -22,9 +18,9 @@ In ALiVE, TAOR markers can be placed on the map to include a number of tactical 
 
 ## Place the Markers
 
-[![](assets/180px-MP_Markers.PNG)](File:MP_Markers.PNG)
+[![](assets_180px-MP_Markers.PNG)](File:MP_Markers.PNG)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:MP_Markers.PNG "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:MP_Markers.PNG "Enlarge")
 
 In this example, there are three TAOR markers placed on the map labelled RED, BLUE and PANAGIA
 
@@ -38,9 +34,9 @@ Tip: Use colouring to make it easy to identify which TAOR is assigned to each si
 
 ## Place the Modules
 
-[![](assets/180px-Mil_Placement.PNG)](File:Mil_Placement.PNG)
+[![](assets_180px-Mil_Placement.PNG)](File:Mil_Placement.PNG)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:Mil_Placement.PNG "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:Mil_Placement.PNG "Enlarge")
 
 Mil Placement (Civ Obj) module setup to place a Company of Light Inf in the RED TAOR
 
@@ -50,9 +46,9 @@ In this scenario, we want OPFOR and BLUFOR to fight it out over the central Pana
 
 ## Check Objectives
 
-[![](assets/180px-MP_Debug.PNG)](File:MP_Debug.PNG)
+[![](assets_180px-MP_Debug.PNG)](File:MP_Debug.PNG)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:MP_Debug.PNG "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:MP_Debug.PNG "Enlarge")
 
 Debug view showing the objectives defined by each Placement module
 
@@ -60,9 +56,9 @@ A good tip is to turn Debug on each Placement module and preview the mission to 
 
 ## Synchronise Military AI Commander
 
-[![](assets/180px-MP_OPCOM.png)](File:MP_OPCOM.png)
+[![](assets_180px-MP_OPCOM.png)](File:MP_OPCOM.png)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:MP_OPCOM.png "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:MP_OPCOM.png "Enlarge")
 
 OPCOM synced to Placement Modules
 

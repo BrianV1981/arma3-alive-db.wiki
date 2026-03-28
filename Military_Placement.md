@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 | Part of: | |
 | --- | --- |
 | |  |  | | --- | --- | |  | **[ALiVE Military](ALiVE_Military "ALiVE Military")** | | |
@@ -10,10 +6,10 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 
 ## Contents
 
-* [1 How It Works](#How_It_Works)
-* [2 TAOR & Objective Blacklists](#TAOR_.26_Objective_Blacklists)
-* [3 Editor Notes](#Editor_Notes)
-* [4 Custom Unit Blacklists](#Custom_Unit_Blacklists)
+* [1 How It Works](#how-it-works)
+* [2 TAOR & Objective Blacklists](#taor-26-objective-blacklists)
+* [3 Editor Notes](#editor-notes)
+* [4 Custom Unit Blacklists](#custom-unit-blacklists)
 
 ## How It Works
 

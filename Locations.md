@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 How to determine what is a valid placement location for CQB, MP, or MCP sites/TAORs:
 
 Load map in editor.  

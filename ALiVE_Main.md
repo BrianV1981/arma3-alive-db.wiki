@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 |  |  |
 | --- | --- |
 |  | **[ALiVE Systems](ALiVE_Systems "ALiVE Systems")** |

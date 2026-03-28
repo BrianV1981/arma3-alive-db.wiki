@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 For some unit mods, the CfgGroups config will be malformed and not follow our guidelines on standardisation [Unit mod authors config standardisation](Unit_Mod_Config_Standardisation "Unit Mod Config Standardisation").
 
 If you really want to be able to use these mods with ALiVE you can provide a mapping for the mod factions.

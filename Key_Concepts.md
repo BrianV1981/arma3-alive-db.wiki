@@ -1,13 +1,9 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Contents
 
-* [1 Terminology](#Terminology)
-* [2 Mission Level vs Addon PBO](#Mission_Level_vs_Addon_PBO)
-* [3 Faction Overrides](#Faction_Overrides)
-* [4 Saving](#Saving)
+* [1 Terminology](#terminology)
+* [2 Mission Level vs Addon PBO](#mission-level-vs-addon-pbo)
+* [3 Faction Overrides](#faction-overrides)
+* [4 Saving](#saving)
 
 ### Terminology
 

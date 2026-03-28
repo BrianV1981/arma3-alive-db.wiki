@@ -1,17 +1,13 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ALiVE is divided into five core components - Core, Military, Support, Ambience and Data.
 
 ## Contents
 
-* [1 Common Object Types](#Common_Object_Types)
-  + [1.1 Hashes](#Hashes)
-  + [1.2 Sectors](#Sectors)
-  + [1.3 Clusters](#Clusters)
-  + [1.4 Objectives](#Objectives)
-* [2 Useful Globals](#Useful_Globals)
+* [1 Common Object Types](#common-object-types)
+  + [1.1 Hashes](#hashes)
+  + [1.2 Sectors](#sectors)
+  + [1.3 Clusters](#clusters)
+  + [1.4 Objectives](#objectives)
+* [2 Useful Globals](#useful-globals)
 
 ## Common Object Types
 

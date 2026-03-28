@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 | Part of: | |
 | --- | --- |
 | |  |  | | --- | --- | |  | **[ALiVE Military](ALiVE_Military "ALiVE Military")** | | |
@@ -10,11 +6,11 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 
 ## Contents
 
-* [1 How It Works](#How_It_Works)
-  + [1.1 Usage](#Usage)
-  + [1.2 Air Tasking Orders](#Air_Tasking_Orders)
-  + [1.3 Carrier Ops](#Carrier_Ops)
-  + [1.4 Editor Notes](#Editor_Notes)
+* [1 How It Works](#how-it-works)
+  + [1.1 Usage](#usage)
+  + [1.2 Air Tasking Orders](#air-tasking-orders)
+  + [1.3 Carrier Ops](#carrier-ops)
+  + [1.4 Editor Notes](#editor-notes)
 
 ## How It Works
 
@@ -22,7 +18,7 @@ While the Military AI Commander is responsible for commanding operations on the 
 
 The ALiVE MACC module creates an Air Component HQ at the nearest airbase to the module location and optionally spawns Air Defenses in the vicinity. MACC uses existing aircraft spawned by the ALiVE Military Placement modules or, if none are available, can spawn additional fixed wing or rotary aircraft. MACC is also capable of conducting naval aviation operations from the CVN-83 USS Freedom.
 
-If [C2ISTAR](Command_&_Control "Command & Control") autotasking is turned on then MACC will also assign Air Tasking Orders to players. Unlike pre-made tactical ground tasks, all ATOs are generated from actual battlefield events.
+If [C2ISTAR](Command___Control "Command & Control") autotasking is turned on then MACC will also assign Air Tasking Orders to players. Unlike pre-made tactical ground tasks, all ATOs are generated from actual battlefield events.
 
 ### Usage
 

@@ -1,26 +1,22 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Contents
 
-* [1 Common ALiVE issues and their troubleshoots](#Common_ALiVE_issues_and_their_troubleshoots)
-  + [1.1 [DS/LS] 'I am getting low server-side FPS on my mission'](#.5BDS.2FLS.5D_.27I_am_getting_low_server-side_FPS_on_my_mission.27)
-  + [1.2 [DS/LS/SL] 'All my spawned AIs defaulted to CSAT and NATO units'](#.5BDS.2FLS.2FSL.5D_.27All_my_spawned_AIs_defaulted_to_CSAT_and_NATO_units.27)
-  + [1.3 [DS/LS/CS/SL] 'I get this message when trying to use the Alive mod'](#.5BDS.2FLS.2FCS.2FSL.5D_.27I_get_this_message_when_trying_to_use_the_Alive_mod.27)
-  + [1.4 [DS/LS/SL] 'I'm getting an error with placement modules and markers'](#.5BDS.2FLS.2FSL.5D_.27I.27m_getting_an_error_with_placement_modules_and_markers.27)
-  + [1.5 [DS] 'Mission takes a very long time to load / Infinite Load Screen'](#.5BDS.5D_.27Mission_takes_a_very_long_time_to_load_.2F_Infinite_Load_Screen.27)
-  + [1.6 [DS/LS/SL] 'Persistence isn't working'](#.5BDS.2FLS.2FSL.5D_.27Persistence_isn.27t_working.27)
-  + [1.7 [CS] 'My Game Crashes on loading a mission on X map with ALiVE'](#.5BCS.5D_.27My_Game_Crashes_on_loading_a_mission_on_X_map_with_ALiVE.27)
-  + [1.8 [DS/LS/SL] 'ACE (or other) IEDs in the IED module do not explode'](#.5BDS.2FLS.2FSL.5D_.27ACE_.28or_other.29_IEDs_in_the_IED_module_do_not_explode.27)
-* [2 Going further:](#Going_further:)
-* [3 ALiVE Common Error Messages (Legacy)](#ALiVE_Common_Error_Messages_.28Legacy.29)
-  + [3.1 I get this message when trying to use the Alive mod](#I_get_this_message_when_trying_to_use_the_Alive_mod)
-  + [3.2 I'm getting an error with placement modules and markers](#I.27m_getting_an_error_with_placement_modules_and_markers)
-  + [3.3 Mission takes a very long time to load](#Mission_takes_a_very_long_time_to_load)
-  + [3.4 Infinite Load Screen](#Infinite_Load_Screen)
-  + [3.5 Persistence isn't working](#Persistence_isn.27t_working)
-  + [3.6 My Game Crashes on loading a mission on X map with ALiVE](#My_Game_Crashes_on_loading_a_mission_on_X_map_with_ALiVE)
+* [1 Common ALiVE issues and their troubleshoots](#common-alive-issues-and-their-troubleshoots)
+  + [1.1 [DS/LS] 'I am getting low server-side FPS on my mission'](#5bds2fls5d-27i-am-getting-low-server-side-fps-on-my-mission27)
+  + [1.2 [DS/LS/SL] 'All my spawned AIs defaulted to CSAT and NATO units'](#5bds2fls2fsl5d-27all-my-spawned-ais-defaulted-to-csat-and-nato-units27)
+  + [1.3 [DS/LS/CS/SL] 'I get this message when trying to use the Alive mod'](#5bds2fls2fcs2fsl5d-27i-get-this-message-when-trying-to-use-the-alive-mod27)
+  + [1.4 [DS/LS/SL] 'I'm getting an error with placement modules and markers'](#5bds2fls2fsl5d-27i27m-getting-an-error-with-placement-modules-and-markers27)
+  + [1.5 [DS] 'Mission takes a very long time to load / Infinite Load Screen'](#5bds5d-27mission-takes-a-very-long-time-to-load-2f-infinite-load-screen27)
+  + [1.6 [DS/LS/SL] 'Persistence isn't working'](#5bds2fls2fsl5d-27persistence-isn27t-working27)
+  + [1.7 [CS] 'My Game Crashes on loading a mission on X map with ALiVE'](#5bcs5d-27my-game-crashes-on-loading-a-mission-on-x-map-with-alive27)
+  + [1.8 [DS/LS/SL] 'ACE (or other) IEDs in the IED module do not explode'](#5bds2fls2fsl5d-27ace-28or-other29-ieds-in-the-ied-module-do-not-explode27)
+* [2 Going further:](#going-further)
+* [3 ALiVE Common Error Messages (Legacy)](#alive-common-error-messages-28legacy29)
+  + [3.1 I get this message when trying to use the Alive mod](#i-get-this-message-when-trying-to-use-the-alive-mod)
+  + [3.2 I'm getting an error with placement modules and markers](#i27m-getting-an-error-with-placement-modules-and-markers)
+  + [3.3 Mission takes a very long time to load](#mission-takes-a-very-long-time-to-load)
+  + [3.4 Infinite Load Screen](#infinite-load-screen)
+  + [3.5 Persistence isn't working](#persistence-isn27t-working)
+  + [3.6 My Game Crashes on loading a mission on X map with ALiVE](#my-game-crashes-on-loading-a-mission-on-x-map-with-alive)
 
 ## Common ALiVE issues and their troubleshoots
 

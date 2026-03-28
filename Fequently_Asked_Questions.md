@@ -1,15 +1,11 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Contents
 
-* [1 Does this comply with addon licences?](#Does_this_comply_with_addon_licences.3F)
-* [2 Can I permanently change an existing addon?](#Can_I_permanently_change_an_existing_addon.3F)
-* [3 Using ORBAT Creator with ALiVE](#Using_ORBAT_Creator_with_ALiVE)
-* [4 Can I use ORBAT Creator without ALiVE?](#Can_I_use_ORBAT_Creator_without_ALiVE.3F)
-* [5 I’ve just created a new faction and there are no units for me to select in the create unit menu?](#I.E2.80.99ve_just_created_a_new_faction_and_there_are_no_units_for_me_to_select_in_the_create_unit_menu.3F)
-* [6 My favorite faction is incompatible with ALiVE, can I fix this with the Orbat Creator?](#My_favorite_faction_is_incompatible_with_ALiVE.2C_can_I_fix_this_with_the_Orbat_Creator.3F)
+* [1 Does this comply with addon licences?](#does-this-comply-with-addon-licences3f)
+* [2 Can I permanently change an existing addon?](#can-i-permanently-change-an-existing-addon3f)
+* [3 Using ORBAT Creator with ALiVE](#using-orbat-creator-with-alive)
+* [4 Can I use ORBAT Creator without ALiVE?](#can-i-use-orbat-creator-without-alive3f)
+* [5 I’ve just created a new faction and there are no units for me to select in the create unit menu?](#ie28099ve-just-created-a-new-faction-and-there-are-no-units-for-me-to-select-in-the-create-unit-menu3f)
+* [6 My favorite faction is incompatible with ALiVE, can I fix this with the Orbat Creator?](#my-favorite-faction-is-incompatible-with-alive2c-can-i-fix-this-with-the-orbat-creator3f)
 
 #### Does this comply with addon licences?
 

@@ -1,10 +1,6 @@
-From ALiVE Wiki
+[![](assets_400px-Wart.png)](File:Wart.png)
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
-[![](assets/400px-Wart.png)](File:Wart.png)
-
-[![](/wiki/skins/common/images/magnify-clip.png)](File:Wart.png "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:Wart.png "Enlarge")
 
 AliVE War Room
 

@@ -1,30 +1,26 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 |  |  |
 | --- | --- |
-| [Icon sys rwg.png](File:Icon_sys_rwg.png) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
+| [Icon sys rwg.png](File_Icon_sys_rwg.png) | **[ALiVE Player](ALiVE_Player "ALiVE Player")** |
 
 ## Contents
 
-* [1 How It Works](#How_It_Works)
-* [2 Commander Actions](#Commander_Actions)
-  + [2.1 Personnel](#Personnel)
-  + [2.2 Intel](#Intel)
-  + [2.3 Logistics](#Logistics)
-  + [2.4 Tasks](#Tasks)
-  + [2.5 Operations](#Operations)
-  + [2.6 Combat Support](#Combat_Support)
-  + [2.7 Military Reports](#Military_Reports)
+* [1 How It Works](#how-it-works)
+* [2 Commander Actions](#commander-actions)
+  + [2.1 Personnel](#personnel)
+  + [2.2 Intel](#intel)
+  + [2.3 Logistics](#logistics)
+  + [2.4 Tasks](#tasks)
+  + [2.5 Operations](#operations)
+  + [2.6 Combat Support](#combat-support)
+  + [2.7 Military Reports](#military-reports)
 
 ## How It Works
 
 C2ISTAR provides a set of tools for the player to use for Command & Control as well as Intelligence, Surveillance, Target Acquisition and Reconnaissance functions.
 
-[![](assets/200px-ComdActions.PNG)](File:ComdActions.PNG)
+[![](assets_200px-ComdActions.PNG)](File:ComdActions.PNG)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:ComdActions.PNG "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:ComdActions.PNG "Enlarge")
 
 Access C2ISTAR via *Commander Actions* in the ALiVE Interaction menu
 
@@ -36,9 +32,9 @@ Access C2ISTAR via *Commander Actions* in the ALiVE Interaction menu
 
 ### Personnel
 
-[![](assets/200px-GrpMgr.PNG)](File:GrpMgr.PNG)
+[![](assets_200px-GrpMgr.PNG)](File:GrpMgr.PNG)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:GrpMgr.PNG "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:GrpMgr.PNG "Enlarge")
 
 Group Manager
 
@@ -48,9 +44,9 @@ The Group Manager is arranged in two duplicate columns showing all friendly grou
 
 ### Intel
 
-[![](assets/200px-AIComdObj.PNG)](File:AIComdObj.PNG)
+[![](assets_200px-AIComdObj.PNG)](File:AIComdObj.PNG)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:AIComdObj.PNG "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:AIComdObj.PNG "Enlarge")
 
 Command Tablet displaying AI Commander's current battle plan
 
@@ -86,9 +82,9 @@ Green box with a question mark - enemy forces sighted in the area
 
 ### Logistics
 
-[![](assets/200px-Player_resupply.png)](File:Player_resupply.png)
+[![](assets_200px-Player_resupply.png)](File:Player_resupply.png)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:Player_resupply.png "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:Player_resupply.png "Enlarge")
 
 Player Combat Logistics Dialogue
 
@@ -126,9 +122,9 @@ The Task Manager enables player commanders to create missions and tasks or choos
 
 ### Operations
 
-[![](assets/200px-OpsTab_WP.PNG)](File:OpsTab_WP.PNG)
+[![](assets_200px-OpsTab_WP.PNG)](File:OpsTab_WP.PNG)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:OpsTab_WP.PNG "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:OpsTab_WP.PNG "Enlarge")
 
 Take control of AI Groups via the Operations Tablet
 
@@ -142,9 +138,9 @@ Once a group runs out of waypoints it will go static and after a short period of
 
 ### Military Reports
 
-[![](assets/200px-SPOTREP.PNG)](File:SPOTREP.PNG)
+[![](assets_200px-SPOTREP.PNG)](File:SPOTREP.PNG)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:SPOTREP.PNG "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:SPOTREP.PNG "Enlarge")
 
 Advanced Markers & SPOTREP
 
@@ -152,9 +148,9 @@ ALiVE's Tactical Reporting suite includes support for Spot Reports (such as SALT
 
 **Advanced Markers & SPOTREPs:** APP6a military markers can be placed by Ctrl-Left Clicking on the map screen. Checking the SPOTREP box will open a sub menu to add a hasty SALTA report (Situation, Activity, Location, Time, Friendly Action). Ctrl-Right Click the marker to delete it.
 
-[![](assets/200px-SITREP.PNG)](File:SITREP.PNG)
+[![](assets_200px-SITREP.PNG)](File:SITREP.PNG)
 
-[![](/wiki/skins/common/images/magnify-clip.png)](File:SITREP.PNG "Enlarge")
+[![](_wiki_skins_common_images_magnify-clip.png)](File:SITREP.PNG "Enlarge")
 
 Situation Report
 
@@ -162,7 +158,7 @@ Situation Report
 
 **Send PATROLREP** from the ALiVE Interaction menu. Patrol Reports are typically sent on returning to base after the completion of a patrol and may summarise information from a number of SITREPs and SPOTREPs (these can be cross referenced in the PATROLREP).
 
-Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Command_%26_Control&oldid=2639](Command_&_Control)’
+Retrieved from ‘[http://alivemod.com/wiki/index.php?title=Command_%26_Control&oldid=2639](Command___Control)’
 
 [Category](Special_Categories "Special:Categories"):
 

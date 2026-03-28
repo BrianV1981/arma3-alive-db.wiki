@@ -1,13 +1,9 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 | Part of: | |
 | --- | --- |
 | |  |  | | --- | --- | |  | **[ALiVE Military](ALiVE_Military "ALiVE Military")** | | |
 | Optional | Synced |
-| |  |  | | --- | --- | |  | **[Military Placement (Mil Obj)](Military_Placement_(Military_Objectives) "Military Placement (Military Objectives)")** | | Optional |
-| |  |  | | --- | --- | |  | **[Military Placement (Civ Obj)](Military_Placement_(Civilian_Objectives) "Military Placement (Civilian Objectives)")** | | Optional |
+| |  |  | | --- | --- | |  | **[Military Placement (Mil Obj)](Military_Placement__Military_Objectives) "Military Placement (Military Objectives)")** | | Optional |
+| |  |  | | --- | --- | |  | **[Military Placement (Civ Obj)](Military_Placement__Civilian_Objectives) "Military Placement (Civilian Objectives)")** | | Optional |
 
 :   **Note:**  CQB Density Settings of over 10% may cause very long load times, especially on large heavily urbanised maps with enterable buildings such as Altis!
 

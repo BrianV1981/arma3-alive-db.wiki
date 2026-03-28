@@ -1,7 +1,3 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 Missions and scenarios posted here are contributions from the community and not directly supported by the ALiVE Dev team. Plaese us the following format when posting:
 
 ### Mission Title
@@ -16,7 +12,7 @@ Missions and scenarios posted here are contributions from the community and not 
 
 ### ALiVE Foursome
 
-[![Vcb briefing.jpg](../images/400px-Vcb_briefing.jpg)](File:Vcb_briefing.jpg)
+[![Vcb briefing.jpg](.._images_400px-Vcb_briefing.jpg)](File:Vcb_briefing.jpg)
 
 * Author: ALiVE Dev Team
 * Type: TvT with AI

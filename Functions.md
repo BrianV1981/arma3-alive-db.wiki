@@ -1,5 +1,3 @@
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Basic information
 
 |  |  |
@@ -11,7 +9,7 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 | Page content language | British English (en-gb) |
 | Indexing by robots | Disallowed |
 | Number of views | 0 |
-| [Number of redirects to this page](Special_WhatLinksHere/Functions "Special:WhatLinksHere/Functions") | 0 |
+| [Number of redirects to this page](Special_WhatLinksHere_Functions "Special:WhatLinksHere/Functions") | 0 |
 
 ## Page protection
 

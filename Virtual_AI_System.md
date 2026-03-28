@@ -1,17 +1,13 @@
-From ALiVE Wiki
-
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 |  |  |
 | --- | --- |
 |  | **[ALiVE Systems](ALiVE_Systems "ALiVE Systems")** |
 
 ## Contents
 
-* [1 How It Works](#How_It_Works)
-  + [1.1 Usage](#Usage)
-  + [1.2 Parameters](#Parameters)
-* [2 Editor Notes](#Editor_Notes)
+* [1 How It Works](#how-it-works)
+  + [1.1 Usage](#usage)
+  + [1.2 Parameters](#parameters)
+* [2 Editor Notes](#editor-notes)
 
 ## How It Works
 
